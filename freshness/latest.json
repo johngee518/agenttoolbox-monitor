@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "fetchedAt": "2026-12-01T15:42:20Z",
+  "fetchedAt": "2026-12-01T15:53:53Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -43,8 +43,8 @@
     {
       "id": "directory-listings",
       "label": "Directory catalog (names, URLs, descriptions)",
-      "lastChecked": "2026-11-06",
-      "ageDays": 25,
+      "lastChecked": "2026-12-01",
+      "ageDays": 0,
       "windowDays": 30,
       "stale": false,
       "pages": [
