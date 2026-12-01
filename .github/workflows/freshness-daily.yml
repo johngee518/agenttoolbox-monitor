@@ -1,0 +1,40 @@
+# Daily dataset freshness check for agenttoolbox.net.
+# Runs at 12:40 UTC (6:40 AM America/Chicago while CST, UTC-6). After mid-March DST it becomes 7:40 AM CDT.
+name: freshness-daily
+on:
+  schedule:
+    - cron: "40 12 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write   # commit freshness/latest.json only
+concurrency:
+  group: freshness-daily
+  cancel-in-progress: false
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE_URL: ${{ vars.SITE_URL || 'https://agenttoolbox.net' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch live freshness.json and write the report
+        run: python3 scripts/freshness_check.py
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshness-report
+          path: |
+            freshness/latest.json
+          retention-days: 14
+      - name: Commit report to freshness/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add freshness/latest.json freshness/*.json
+          if git diff --cached --quiet; then
+            echo "No freshness report change."
+            exit 0
+          fi
+          git commit -m "Freshness report $(python3 -c 'import json;print(json.load(open("freshness/latest.json"))["generatedAt"])')"
+          git push

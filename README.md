@@ -28,3 +28,28 @@ JSON-LD, alt text, viewport, lang, favicon, hreflang, soft 404 and broken intern
 `safety-alert` + `seo-alert` ("SEO check failing: agenttoolbox.net"), closed automatically when passing. The safety-check workflow
 ignores `seo-alert` issues so the two alerts never overwrite each other.
 - Run now: `gh workflow run seo-daily.yml -R johngee518/agenttoolbox-monitor`
+
+## Freshness check (daily, `.github/workflows/freshness-daily.yml`)
+Runs once a day at 12:40 UTC (6:40 AM America/Chicago while CST, which is UTC-6; after mid-March this is 7:40 AM CDT) and on manual run. Stdlib Python, one GET to the public `https://agenttoolbox.net/freshness.json`. No secrets.
+
+It flags any dataset past the window published in that document and writes the result here:
+
+- `freshness/latest.json` on branch `main` (the file the morning daily-file routine should read)
+- `freshness/YYYY-MM-DD.json` (same contents, dated)
+- A workflow artifact named `freshness-report`, kept 14 days
+
+Read it from the box (no auth needed for the raw file):
+
+```
+curl -fsSL https://raw.githubusercontent.com/johngee518/agenttoolbox-monitor/main/freshness/latest.json
+```
+
+Or:
+
+```
+gh api repos/johngee518/agenttoolbox-monitor/contents/freshness/latest.json --jq .content | base64 -d
+```
+
+If `status` is `"stale"`, put each `stale[].reason` at the **top** of `/workspace/shared/daily/YYYY-MM-DD/carl.md`, then the usual `Shipped` / `Blockers` / `Needs John` lines (max 10 lines, README format). A stale report does not fail the job and does not open a safety-alert issue. The job fails only if the live freshness document cannot be fetched or parsed.
+
+Run now: `gh workflow run freshness-daily.yml -R johngee518/agenttoolbox-monitor`
