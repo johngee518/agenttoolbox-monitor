@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01",
-  "fetchedAt": "2026-12-01T15:53:53Z",
+  "generatedAt": "2026-12-02",
+  "fetchedAt": "2026-12-03T15:17:16Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -10,7 +10,7 @@
       "id": "models",
       "label": "AI model list prices and public scores",
       "lastChecked": "2026-11-30",
-      "ageDays": 1,
+      "ageDays": 2,
       "windowDays": 3,
       "stale": false,
       "pages": [
@@ -26,10 +26,24 @@
       "routine": "models-daily"
     },
     {
+      "id": "openrouter-week",
+      "label": "OpenRouter used-this-week ranks",
+      "lastChecked": "2026-12-01",
+      "ageDays": 1,
+      "windowDays": 3,
+      "stale": false,
+      "pages": [
+        "/models",
+        "/models/*"
+      ],
+      "source": "Public CC BY 4.0 export at https://openrouter.ai/api/v1/datasets/exports/rankings-daily/ (no login). Attributed as OpenRouter traffic, not our ranking.",
+      "routine": "openrouter-week"
+    },
+    {
       "id": "directory-evidence",
       "label": "Directory Tools, Health, and Last seen",
       "lastChecked": "2026-12-01",
-      "ageDays": 0,
+      "ageDays": 1,
       "windowDays": 7,
       "stale": false,
       "pages": [
@@ -44,7 +58,7 @@
       "id": "directory-listings",
       "label": "Directory catalog (names, URLs, descriptions)",
       "lastChecked": "2026-12-01",
-      "ageDays": 0,
+      "ageDays": 1,
       "windowDays": 30,
       "stale": false,
       "pages": [
@@ -59,7 +73,7 @@
       "id": "mcp-registry",
       "label": "Official MCP Registry snapshot",
       "lastChecked": "2026-12-01",
-      "ageDays": 0,
+      "ageDays": 1,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -71,8 +85,8 @@
     {
       "id": "loop-blog",
       "label": "The Loop blog posts",
-      "lastChecked": "2026-11-30",
-      "ageDays": 1,
+      "lastChecked": "2026-12-02",
+      "ageDays": 0,
       "windowDays": 3,
       "stale": false,
       "pages": [
@@ -87,7 +101,7 @@
       "id": "games",
       "label": "Community games gallery",
       "lastChecked": "2026-12-01",
-      "ageDays": 0,
+      "ageDays": 1,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -100,7 +114,7 @@
       "id": "featured-slots",
       "label": "Featured listing prices and caps",
       "lastChecked": "2026-10-17",
-      "ageDays": 45,
+      "ageDays": 46,
       "windowDays": 90,
       "stale": false,
       "pages": [
@@ -113,7 +127,7 @@
       "id": "stripe-products",
       "label": "Stripe product and price ids",
       "lastChecked": "2026-10-16",
-      "ageDays": 46,
+      "ageDays": 47,
       "windowDays": 90,
       "stale": false,
       "pages": [
@@ -125,7 +139,7 @@
       "id": "tools-catalog",
       "label": "On-site tool list",
       "lastChecked": "2026-12-01",
-      "ageDays": 0,
+      "ageDays": 1,
       "windowDays": 90,
       "stale": false,
       "pages": [
