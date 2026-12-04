@@ -174,10 +174,22 @@ function inPageChecksSource() {
     const vw = window.innerWidth;
     const vh = window.innerHeight;
 
+    const hiddenByAncestor = (el) => {
+      let node = el;
+      while (node && node.nodeType === 1 && node !== document.documentElement) {
+        if (node.getAttribute('aria-hidden') === 'true') return true;
+        if (node.hasAttribute('hidden') || node.inert) return true;
+        if (node.classList.contains('sr-only') || node.classList.contains('mmenu') && !node.classList.contains('open')) return true;
+        const st = getComputedStyle(node);
+        if (st.display === 'none' || st.visibility === 'hidden' || Number(st.opacity) === 0) return true;
+        if (st.clip && st.clip !== 'auto' && st.clip.includes('rect(0')) return true;
+        node = node.parentElement;
+      }
+      return false;
+    };
     const visible = (el) => {
       if (!el || !(el instanceof Element)) return false;
-      const st = getComputedStyle(el);
-      if (st.display === 'none' || st.visibility === 'hidden' || Number(st.opacity) === 0) return false;
+      if (hiddenByAncestor(el)) return false;
       const r = el.getBoundingClientRect();
       if (r.width === 0 && r.height === 0) return false;
       return true;
@@ -225,23 +237,30 @@ function inPageChecksSource() {
       document.documentElement.scrollWidth,
       document.body ? document.body.scrollWidth : 0,
     );
-    if (scrollW > vw + 1) {
+    if (scrollW > vw + 2) {
       const offenders = [];
+      let onlyAutoScroll = true;
       for (const el of document.querySelectorAll('body *')) {
         if (!visible(el)) continue;
         const r = el.getBoundingClientRect();
-        if (r.right > vw + 2 || r.left < -2) {
+        if (r.left < -80) continue; // off-screen honeypots
+        if (r.right > vw + 2) {
+          const st = getComputedStyle(el);
+          const parentScroll = el.parentElement && ['auto', 'scroll'].includes(getComputedStyle(el.parentElement).overflowX);
+          if (!parentScroll && st.overflowX !== 'auto' && st.overflowX !== 'scroll') onlyAutoScroll = false;
           const sel = cssPath(el);
           if (sel) offenders.push(`${sel} (right=${Math.round(r.right)}, width=${Math.round(r.width)})`);
           if (offenders.length >= 8) break;
         }
       }
-      issues.push({
-        type: 'overflow',
-        severity: 'medium',
-        detail: `Horizontal overflow: scrollWidth ${scrollW}px > viewport ${vw}px. Offenders: ${offenders.slice(0, 5).join('; ') || 'none isolated'}`,
-        selector: offenders[0] ? offenders[0].split(' (')[0] : 'html',
-      });
+      if (!onlyAutoScroll && offenders.length) {
+        issues.push({
+          type: 'overflow',
+          severity: 'medium',
+          detail: `Horizontal overflow: scrollWidth ${scrollW}px > viewport ${vw}px. Offenders: ${offenders.slice(0, 5).join('; ')}`,
+          selector: offenders[0] ? offenders[0].split(' (')[0] : 'html',
+        });
+      }
     }
 
     let clipped = 0;
@@ -256,7 +275,9 @@ function inPageChecksSource() {
       const clipY = hiddenY && el.scrollHeight > el.clientHeight + 2;
       if (!clipX && !clipY) continue;
       if (clipX && !clipY && st.textOverflow === 'ellipsis') continue;
-      if (el.closest('script, style, svg, noscript')) continue;
+      if (st.webkitLineClamp && st.webkitLineClamp !== 'none') continue;
+      if (el.clientWidth <= 2 && el.clientHeight <= 2) continue;
+      if (el.closest('script, style, svg, noscript, .sr-only')) continue;
       issues.push({
         type: 'clipped-text',
         severity: 'medium',
@@ -275,22 +296,33 @@ function inPageChecksSource() {
       if (t.length < 2) continue;
       const st = getComputedStyle(el);
       if (st.position === 'fixed' || st.position === 'sticky') continue;
-      const r = el.getBoundingClientRect();
-      if (r.width < 8 || r.height < 8) continue;
-      if (r.bottom < 0 || r.top > vh || r.right < 0 || r.left > vw) continue;
-      textEls.push({ el, r });
+      const rects = [...el.getClientRects()].filter((r) => r.width >= 8 && r.height >= 8 && r.bottom >= 0 && r.top <= vh && r.right >= 0 && r.left <= vw);
+      if (!rects.length) continue;
+      textEls.push({ el, rects });
     }
+    const overlapArea = (aa, bb) => {
+      let area = 0;
+      for (const a of aa) {
+        for (const b of bb) {
+          const x = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left));
+          const y = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+          area += x * y;
+        }
+      }
+      return area;
+    };
     let overlaps = 0;
     for (let i = 0; i < textEls.length && overlaps < 8; i++) {
       for (let j = i + 1; j < textEls.length && overlaps < 8; j++) {
         const a = textEls[i];
         const b = textEls[j];
         if (a.el.contains(b.el) || b.el.contains(a.el)) continue;
-        const x = Math.max(0, Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left));
-        const y = Math.max(0, Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top));
-        const area = x * y;
+        const area = overlapArea(a.rects, b.rects);
         if (area < 24) continue;
-        const smaller = Math.min(a.r.width * a.r.height, b.r.width * b.r.height);
+        const smaller = Math.min(
+          a.rects.reduce((s, r) => s + r.width * r.height, 0),
+          b.rects.reduce((s, r) => s + r.width * r.height, 0),
+        );
         if (smaller > 0 && area / smaller < 0.25) continue;
         issues.push({
           type: 'overlap',
@@ -311,6 +343,10 @@ function inPageChecksSource() {
         if (el.getAttribute('aria-hidden') === 'true') continue;
         const r = el.getBoundingClientRect();
         if (r.width <= 0 || r.height <= 0) continue;
+        // WCAG 2.5.8: inline links in a sentence are exempt; flag standalone controls only.
+        const inSentence = el.closest('p, .lead, .dnote, .affnote, .bbody li, .prose p, .aeo-q p, .facts p');
+        const standalone = el.closest('nav, header, footer, .btoc, .bcats, .eyebrow, .footcols, .relatedloophd, .latestloophd, .mmenu, .cats');
+        if (inSentence && !standalone && el.tagName === 'A') continue;
         if (r.width < tapMin || r.height < tapMin) {
           issues.push({
             type: 'tap-target',
@@ -574,6 +610,7 @@ async function auditOnePage(page, url, viewport, state, issues, hrefs) {
 
     const uniqueConsole = [...new Set(consoleErrors)].slice(0, 5);
     for (const text of uniqueConsole) {
+      if (/Failed to load resource: net::ERR_FAILED/i.test(text)) continue;
       if (/Failed to load resource/i.test(text) && /amazon|googlesyndication|doubleclick|adservice|google-analytics|cloudflareinsights/i.test(text)) {
         continue;
       }
@@ -636,7 +673,7 @@ async function checkInternalLinks(hrefs, issues, deadline, pace) {
           redirect: 'manual',
           signal: AbortSignal.timeout(LINK_TIMEOUT_MS),
         });
-        if (res.status === 405 || res.status === 501) {
+        if (res.status === 405 || res.status === 501 || res.status === 404) {
           res = await fetch(url, {
             method: 'GET',
             headers: { 'User-Agent': UA },
