@@ -1,9 +1,9 @@
 # Daily dataset freshness check for agenttoolbox.net.
-# Runs at 12:40 UTC (6:40 AM America/Chicago while CST, UTC-6). After mid-March DST it becomes 7:40 AM CDT.
+# Runs at 10:00 UTC (4:00 AM America/Chicago while CST, UTC-6). After mid-March DST it becomes 5:00 AM CDT.
 name: freshness-daily
 on:
   schedule:
-    - cron: "40 12 * * *"
+    - cron: "0 10 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write   # commit freshness/latest.json only
