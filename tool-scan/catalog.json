@@ -146,5 +146,45 @@
 {
 "name": "FlashData MCP Server",
 "url": "https://github.com/flashdatadev/flashdata-mcp"
+},
+{
+"name": "lazygit",
+"url": "https://github.com/jesseduffield/lazygit"
+},
+{
+"name": "Orca",
+"url": "https://github.com/stablyai/orca"
+},
+{
+"name": "spec-kit",
+"url": "https://github.com/github/spec-kit"
+},
+{
+"name": "open-code-review",
+"url": "https://github.com/alibaba/open-code-review"
+},
+{
+"name": "GitHub CLI",
+"url": "https://github.com/cli/cli"
+},
+{
+"name": "pi",
+"url": "https://github.com/earendil-works/pi"
+},
+{
+"name": "agent-browser",
+"url": "https://github.com/vercel-labs/agent-browser"
+},
+{
+"name": "jj",
+"url": "https://github.com/jj-vcs/jj"
+},
+{
+"name": "markitdown",
+"url": "https://github.com/microsoft/markitdown"
+},
+{
+"name": "context7",
+"url": "https://github.com/upstash/context7"
 }
 ]
