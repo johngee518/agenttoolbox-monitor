@@ -2,3 +2,5 @@ out/
 site/
 body.md
 __pycache__/
+node_modules
+node_modules/

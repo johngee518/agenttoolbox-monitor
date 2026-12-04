@@ -53,3 +53,18 @@ gh api repos/johngee518/agenttoolbox-monitor/contents/freshness/latest.json --jq
 If `status` is `"stale"`, put each `stale[].reason` at the **top** of `/workspace/shared/daily/YYYY-MM-DD/carl.md`, then the usual `Shipped` / `Blockers` / `Needs John` lines (max 10 lines, README format). A stale report does not fail the job and does not open a safety-alert issue. The job fails only if the live freshness document cannot be fetched or parsed.
 
 Run now: `gh workflow run freshness-daily.yml -R johngee518/agenttoolbox-monitor`
+
+## UX check (daily, `.github/workflows/ux-check-daily.yml`)
+Runs once a day at 10:00 UTC (4:00 AM America/Chicago while CST, UTC-6; after mid-March this is 5:00 AM CDT) and on manual run. Playwright Chromium (phone 390×844 and desktop 1366×900) plus axe-core and Lighthouse. **Crawls `https://agenttoolbox.pages.dev`**, not the custom domain, so Cloudflare zone analytics, AdSense, and Amazon are not counted. User-Agent `AgentToolboxUXCheck/1.0`. Ad, analytics, Cloudflare beacon, and `amazon.*` requests are blocked; Amazon links are never clicked.
+
+Checks every sitemap URL for non-200 responses, console errors, failed first-party requests, broken images, horizontal overflow, clipped or overlapping text, phone tap targets under 24×24 CSS px, serious/critical axe-core findings (including contrast), CLS > 0.1, LCP > 2.5s, slow loads, empty main/list states, missing nav, and unique internal-link 404s (rewritten to the Pages alias, never fetched on agenttoolbox.net). Lighthouse performance and accessibility run on home, /models, one compare page, /blog, and one post, at both widths.
+
+Writes:
+
+- `ux-check/latest.json` on branch `main` (the file the morning daily-file routine should read)
+- `ux-check/summary.md`
+- A workflow artifact named `ux-check-report`, kept 14 days
+
+The job commits the report even when issues are found. It fails only if the script crashes, `npm audit` reports high/critical, or the report cannot be pushed. Findings go under **UX check:** in `/workspace/shared/daily/YYYY-MM-DD/carl.md`.
+
+Run now: `gh workflow run ux-check-daily.yml -R johngee518/agenttoolbox-monitor`

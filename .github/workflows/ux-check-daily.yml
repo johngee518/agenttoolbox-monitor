@@ -1,0 +1,76 @@
+# Daily UI/UX crawl of the Agent Toolbox production Pages alias (phone + desktop).
+# Runs at 10:00 UTC (4:00 AM America/Chicago while CST, UTC-6). After mid-March DST it becomes 5:00 AM CDT.
+# Crawls https://agenttoolbox.pages.dev (not agenttoolbox.net) so zone analytics, AdSense, and Amazon are not hit.
+name: ux-check-daily
+on:
+  schedule:
+    - cron: "0 10 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write   # commit ux-check/latest.json and ux-check/summary.md only
+concurrency:
+  group: ux-check-daily
+  cancel-in-progress: false
+jobs:
+  ux-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Hardcoded Pages alias. Do not use vars.SITE_URL (that is the custom domain).
+      SITE_URL: https://agenttoolbox.pages.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Audit (fail on high or critical)
+        run: npm audit --audit-level=high
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run UX check
+        id: ux
+        run: node scripts/ux_check.mjs
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f ux-check/summary.md ]; then
+            cat ux-check/summary.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No ux-check/summary.md was written." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ux-check-report
+          path: |
+            ux-check/latest.json
+            ux-check/summary.md
+          retention-days: 14
+          if-no-files-found: warn
+      - name: Commit report to ux-check/
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ ! -f ux-check/latest.json ]; then
+            echo "No report to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ux-check/latest.json ux-check/summary.md
+          if git diff --cached --quiet; then
+            echo "No UX report change."
+            exit 0
+          fi
+          DATE=$(python3 -c 'import json;print(json.load(open("ux-check/latest.json"))["date"])')
+          git commit -m "UX check report ${DATE}"
+          # Rebase-retry in case freshness-daily (same 4 AM slot) pushed first.
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((i * 5))
+          done
+          echo "Failed to push UX report after retries."
+          exit 1

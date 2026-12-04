@@ -1,0 +1,17 @@
+{
+  "name": "agenttoolbox-ux-check",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Daily UX crawl for Agent Toolbox (Playwright + axe-core + Lighthouse)",
+  "type": "module",
+  "scripts": {
+    "ux-check": "node scripts/ux_check.mjs"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "axe-core": "4.14.1",
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "13.7.0",
+    "playwright": "1.65.2"
+  }
+}
