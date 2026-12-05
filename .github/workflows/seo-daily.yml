@@ -4,7 +4,7 @@
 name: seo-daily
 on:
   schedule:
-    - cron: "0 10 * * *"   # daily 10:00 UTC (4:00 AM CST / 5:00 AM CDT)
+    - cron: "7 10 * * *"   # daily 10:07 UTC (4:07 AM CST / 5:07 AM CDT)
   workflow_dispatch: {}
 permissions:
   contents: read

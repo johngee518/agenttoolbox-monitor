@@ -3,7 +3,7 @@
 name: freshness-daily
 on:
   schedule:
-    - cron: "0 10 * * *"
+    - cron: "7 10 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write   # commit freshness/latest.json only

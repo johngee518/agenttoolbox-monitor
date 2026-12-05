@@ -4,7 +4,7 @@
 name: ux-check-daily
 on:
   schedule:
-    - cron: "0 10 * * *"
+    - cron: "7 10 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write   # commit ux-check/latest.json and ux-check/summary.md only
