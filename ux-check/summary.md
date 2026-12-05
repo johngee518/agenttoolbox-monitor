@@ -1,35 +1,22 @@
-# UX check 2026-12-04
+# UX check 2026-12-05
 - Status: issues
-- Pages crawled: 216
-- Issues: 1726 high, 2202 medium, 0 low
-- By type: overlap 1722, tap-target 1430, console-error 436, clipped-text 299, overflow 23, axe-scrollable-region-focusable 11, axe-label 2, empty-state 2, internal-404 2, axe-link-in-text-block 1
+- Pages crawled: 219
+- Issues: 2 high, 92 medium, 0 low
+- By type: tap-target 91, axe-aria-valid-attr-value 2, internal-404 1
 - Redirect to canonical: no
 - Truncated: no
-- Run: https://github.com/johngee518/agenttoolbox-monitor/actions/runs/47371556315
+- Run: https://github.com/johngee518/agenttoolbox-monitor/actions/runs/47537125411
 ## Lighthouse
 - phone https://agenttoolbox.pages.dev/: perf 98, a11y 100
 - desktop https://agenttoolbox.pages.dev/: perf 100, a11y 100
-- phone https://agenttoolbox.pages.dev/models: perf 99, a11y 100
-- desktop https://agenttoolbox.pages.dev/models: perf 100, a11y 97
+- phone https://agenttoolbox.pages.dev/models: perf 100, a11y 100
+- desktop https://agenttoolbox.pages.dev/models: perf 100, a11y 100
 - phone https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra: perf 99, a11y 100
 - desktop https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra: perf 100, a11y 100
-- phone https://agenttoolbox.pages.dev/blog: perf 99, a11y 100
+- phone https://agenttoolbox.pages.dev/blog: perf 100, a11y 100
 - desktop https://agenttoolbox.pages.dev/blog: perf 100, a11y 100
-- phone https://agenttoolbox.pages.dev/blog/mcp-progress-cancellation-timeouts: perf 100, a11y 100
-- desktop https://agenttoolbox.pages.dev/blog/mcp-progress-cancellation-timeouts: perf 100, a11y 100
+- phone https://agenttoolbox.pages.dev/blog/knowledge-cutoffs-for-agents: perf 99, a11y 100
+- desktop https://agenttoolbox.pages.dev/blog/knowledge-cutoffs-for-agents: perf 100, a11y 100
 ## High issues
-- [overlap] / (phone): Text boxes overlap by 9945px²
-- [overlap] / (phone): Text boxes overlap by 6546px²
-- [overlap] / (phone): Text boxes overlap by 9942px²
-- [overlap] / (phone): Text boxes overlap by 19777px²
-- [overlap] / (phone): Text boxes overlap by 22636px²
-- [overlap] / (phone): Text boxes overlap by 18655px²
-- [overlap] / (phone): Text boxes overlap by 17383px²
-- [overlap] / (phone): Text boxes overlap by 11382px²
-- [overlap] /directory (phone): Text boxes overlap by 14099px²
-- [overlap] /directory (phone): Text boxes overlap by 18670px²
-- [overlap] /directory (phone): Text boxes overlap by 6212px²
-- [overlap] /directory (phone): Text boxes overlap by 10940px²
-- [overlap] /directory (phone): Text boxes overlap by 9882px²
-- [overlap] /directory (phone): Text boxes overlap by 7628px²
-- [overlap] /directory (phone): Text boxes overlap by 2568px²
+- [axe-aria-valid-attr-value] /search (phone): ARIA attributes must conform to valid values (1 node): #_R_2av5t5b_
+- [axe-aria-valid-attr-value] /search (desktop): ARIA attributes must conform to valid values (1 node): #_R_2av5t5b_
