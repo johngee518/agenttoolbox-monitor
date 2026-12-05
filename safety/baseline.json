@@ -2,7 +2,7 @@
   "pages": {
     "/": "0bd95601890f9f00a95b65d5b9666e925809f03139a0049989045c8f3d6f184f",
     "/pricing": "8b438ff0a37dbefc603ac41cb1665b73ff190d1aeea5e171f2bbf8de1fa55857",
-    "/terms": "3aad4f072a6250a45a1387fe9826b149b2915ec43daf795a1efd45bd0ee2a311"
+    "/terms": "1e5e47cbf00ad00bea321e41560ffbe4a33e8d68d1b802dfb2f78a9786330503"
   },
   "checkout_allowlist": [
     "https://buy.stripe.com/5kQdR938O1Yhcb0f8y7kc02",
@@ -10,5 +10,5 @@
     "https://buy.stripe.com/cNieVdaBg9qJ3Eu1hI7kc0a",
     "https://buy.stripe.com/dRm28raBgbyRgrg0dE7kc01"
   ],
-  "updated": "2026-11-19T03:07:38Z"
+  "updated": "2026-12-05T15:37:47.058111+00:00"
 }
