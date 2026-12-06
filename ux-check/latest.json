@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "status": "issues",
-  "pagesCrawled": 219,
+  "pagesCrawled": 221,
   "issues": [
     {
       "severity": "medium",
@@ -14,575 +14,15 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 103×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(1) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 71×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(2) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 169×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(3) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 102×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(4) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 146×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(5) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 82×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(6) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 118×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(7) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 51×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(8) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 71×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(9) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 71×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(10) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 111×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(11) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 90×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(12) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 103×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(13) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 101×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(14) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/guides/cheapest-llm-apis-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 95×15 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(16) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 123×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(1) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(1) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 110×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(2) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(2) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 102×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(3) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(3) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 125×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(4) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(4) > th > span.facts-inline:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 123×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(5) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(5) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 89×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(6) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(6) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 87×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(7) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 63×14 CSS px (min 24)",
-      "selector": "tbody > tr:nth-of-type(7) > th > span.facts-inline > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models",
-      "viewport": "phone",
-      "detail": "Tap target 87×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(8) > th > a"
-    },
-    {
-      "severity": "high",
-      "type": "axe-aria-valid-attr-value",
-      "url": "https://agenttoolbox.pages.dev/search",
-      "viewport": "phone",
-      "detail": "ARIA attributes must conform to valid values (1 node): #_R_2av5t5b_",
-      "selector": "#_R_2av5t5b_"
-    },
-    {
-      "severity": "high",
-      "type": "axe-aria-valid-attr-value",
-      "url": "https://agenttoolbox.pages.dev/search",
-      "viewport": "desktop",
-      "detail": "ARIA attributes must conform to valid values (1 node): #_R_2av5t5b_",
-      "selector": "#_R_2av5t5b_"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 125×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(1) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 206×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(2) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 87×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(3) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 87×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(1) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 87×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(2) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 136×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(3) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 144×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(4) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 101×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(5) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 63×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(6) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 124×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(7) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 178×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(8) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 123×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(1) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 110×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(2) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 102×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(3) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/best-for-agents",
-      "viewport": "phone",
-      "detail": "Tap target 125×17 CSS px (min 24)",
-      "selector": "table.mtable > tbody > tr:nth-of-type(4) > th > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-fable-5-2",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-neon",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6.2-astra",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-carbon",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-opus-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6-astra",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6.2-sol",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
       "url": "https://agenttoolbox.pages.dev/models/gpt-6.1-sol",
       "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
+      "detail": "Tap target 83×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
     },
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-sonnet-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-hydrogen",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-argon",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6.1-terra",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-fable-5-1",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/muse-wonder",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-haiku-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(15) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/deepseek-v4.1-flash",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(16) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-3.8-flash",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(16) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6-luna",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(16) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/deepseek-v4-pro",
-      "viewport": "phone",
-      "detail": "Tap target 56×17 CSS px (min 24)",
-      "selector": "table > tbody > tr:nth-of-type(16) > td:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-argon-vs-gpt-6.1-terra",
-      "viewport": "phone",
-      "detail": "Tap target 87×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-carbon-vs-claude-opus-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 96×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-argon-vs-claude-fable-5-1",
-      "viewport": "phone",
-      "detail": "Tap target 87×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.2-astra-vs-gemini-4-carbon",
-      "viewport": "phone",
-      "detail": "Tap target 96×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(3) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/claude-fable-5-2-vs-gemini-4-neon",
+      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -590,23 +30,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-carbon-vs-gpt-6-astra",
-      "viewport": "phone",
-      "detail": "Tap target 96×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-carbon-vs-gpt-6.2-sol",
-      "viewport": "phone",
-      "detail": "Tap target 96×15 CSS px (min 24)",
-      "selector": "table > thead > tr > th:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/models-and-runtime",
+      "url": "https://agenttoolbox.pages.dev/best/observability",
       "viewport": "phone",
       "detail": "Tap target 46×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -678,74 +102,10 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/about",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/contact",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/directory",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/legal",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/disclosure",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
       "url": "https://agenttoolbox.pages.dev/hi/privacy",
       "viewport": "phone",
       "detail": "Tap target 168×17 CSS px (min 24)",
       "selector": "main#main > div.prose.fadeup > ul:nth-of-type(2) > li:nth-of-type(6) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/privacy",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/hi/terms",
-      "viewport": "phone",
-      "detail": "Tap target 16×24 CSS px (min 24)",
-      "selector": "div.footcols:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
     },
     {
       "severity": "medium",
@@ -760,7 +120,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 98,
+      "perf": 95,
       "a11y": 100
     },
     {
@@ -772,7 +132,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -784,7 +144,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -796,7 +156,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -806,13 +166,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/knowledge-cutoffs-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/file-editing-tools-for-coding-agents",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/knowledge-cutoffs-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/file-editing-tools-for-coding-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -820,7 +180,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 629,
-  "generatedAt": "2026-12-05T15:47:25.309Z",
-  "durationMs": 637460
+  "linksChecked": 633,
+  "generatedAt": "2026-12-06T18:52:35.249Z",
+  "durationMs": 747123
 }
