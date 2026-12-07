@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "status": "issues",
-  "pagesCrawled": 221,
+  "pagesCrawled": 222,
   "issues": [
     {
       "severity": "medium",
@@ -14,7 +14,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gpt-6.1-sol",
+      "url": "https://agenttoolbox.pages.dev/models/gemini-4-argon",
       "viewport": "phone",
       "detail": "Tap target 83×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -22,7 +22,15 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
+      "url": "https://agenttoolbox.pages.dev/models/gemini-3.8-flash",
+      "viewport": "phone",
+      "detail": "Tap target 83×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/compare/claude-opus-5-5-vs-gpt-6-astra",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -30,7 +38,15 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/observability",
+      "url": "https://agenttoolbox.pages.dev/best/mcp",
+      "viewport": "phone",
+      "detail": "Tap target 46×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/best/coding-agents",
       "viewport": "phone",
       "detail": "Tap target 46×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -120,7 +136,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 95,
+      "perf": 97,
       "a11y": 100
     },
     {
@@ -132,7 +148,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 98,
+      "perf": 97,
       "a11y": 100
     },
     {
@@ -166,13 +182,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/file-editing-tools-for-coding-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/caching-mcp-tool-lists-for-agents",
       "form": "phone",
       "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/file-editing-tools-for-coding-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/caching-mcp-tool-lists-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -180,7 +196,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 633,
-  "generatedAt": "2026-12-06T18:52:35.249Z",
-  "durationMs": 747123
+  "linksChecked": 635,
+  "generatedAt": "2026-12-07T23:57:52.484Z",
+  "durationMs": 751933
 }
