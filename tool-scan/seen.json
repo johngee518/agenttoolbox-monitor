@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "items": {
 "0-ai-ug/cate": {
 "status": "verified",
@@ -62,6 +62,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"0x307/aethel-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "0x5t4l1n/usbguard-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -107,6 +114,13 @@
 "reason": "no OSI license detected",
 "stars": 431,
 "date": "2026-12-04"
+},
+"0xfourkane/odds-to-edge-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "0xfreak0/sui-mcp": {
 "status": "rejected",
@@ -299,6 +313,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-21"
 },
+"11x-ventures/bono-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "12happyhq/12happy-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -318,6 +339,13 @@
 "reason": "not a tool (list/tutorial/course)",
 "stars": 0,
 "date": "2026-12-07"
+},
+"15564412316-blip/brollbase-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "15838328874/pi": {
 "status": "rejected",
@@ -513,6 +541,13 @@
 "stars": 9,
 "date": "2026-12-07",
 "recheck": "2026-12-18"
+},
+"2ez4gcx/sketchup-mcp": {
+"status": "rejected",
+"reason": "below star floor (31)",
+"stars": 31,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "2fastlabs/agent-squad": {
 "status": "rejected",
@@ -2160,6 +2195,13 @@
 "stars": 1,
 "date": "2026-12-04"
 },
+"adwaveinc/wavefront-plugins": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "aegi-intelligence/aegi-integrations": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -3151,6 +3193,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-13"
 },
+"ahmedsaed/makhzan": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "ahmet-dedeler/ai-llm-comparison": {
 "status": "rejected",
 "reason": "stale (last commit 2026-09-30)",
@@ -3191,6 +3240,12 @@
 "stars": 291,
 "date": "2026-12-04",
 "recheck": "2026-12-20"
+},
+"ahpxex/read-aware": {
+"status": "verified",
+"reason": null,
+"stars": 532,
+"date": "2026-12-08"
 },
 "ahtasham00/tactab": {
 "status": "rejected",
@@ -3666,6 +3721,13 @@
 "reason": null,
 "stars": 5532,
 "date": "2026-12-04"
+},
+"aiproductlabs/instant-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "air-catfish/beesum-min": {
 "status": "rejected",
@@ -5194,6 +5256,13 @@
 "stars": 504,
 "date": "2026-12-04"
 },
+"am-digital-research-environment/amira-mcp-server": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
+},
 "amacunia/biennial-update-sentinel-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -5362,6 +5431,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"american-cloud/americancloud-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "amet13/overfull": {
 "status": "verified",
@@ -5712,6 +5788,12 @@
 "reason": null,
 "stars": 307,
 "date": "2026-12-04"
+},
+"andrew-babo/muse4ai": {
+"status": "verified",
+"reason": null,
+"stars": 1926,
+"date": "2026-12-08"
 },
 "andrewaskins/whichsitesuse": {
 "status": "rejected",
@@ -6336,6 +6418,13 @@
 "stars": 2058,
 "date": "2026-12-04"
 },
+"antigravitylanguagepack/antigravitylanguagepack": {
+"status": "rejected",
+"reason": "below star floor (110)",
+"stars": 110,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "antoinegou/ssrs2": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -6797,6 +6886,13 @@
 "stars": 594,
 "date": "2026-12-04"
 },
+"apiwings/apiwings-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "apodexai/frontieragent": {
 "status": "verified",
 "reason": null,
@@ -6952,6 +7048,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-11"
+},
+"aqua319d/signay-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "aquilo-solution-s/proxiima-plugin": {
 "status": "rejected",
@@ -7395,6 +7498,13 @@
 "stars": 662,
 "date": "2026-12-04"
 },
+"armanalabsai/arlcoin.io": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "armanckeser/kumbara": {
 "status": "rejected",
 "reason": "below star floor (4)",
@@ -7527,6 +7637,13 @@
 "stars": 4,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"arthur-pedro/blender-object-bundle": {
+"status": "rejected",
+"reason": "below star floor (103)",
+"stars": 103,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "arthurhoch/context-mcp": {
 "status": "rejected",
@@ -7771,6 +7888,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"ashes47/zolid-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "asheshgoplani/agent-deck": {
 "status": "verified",
 "reason": null,
@@ -7872,6 +7996,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"askalf/dario": {
+"status": "verified",
+"reason": null,
+"stars": 599,
+"date": "2026-12-08"
+},
 "askbudi/roundtable": {
 "status": "rejected",
 "reason": "below star floor (129)",
@@ -7885,6 +8015,12 @@
 "stars": 0,
 "date": "2026-12-06",
 "recheck": "2026-12-13"
+},
+"asklokesh/loki-mode": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 1130,
+"date": "2026-12-08"
 },
 "asktheway/dsh-auto-memory": {
 "status": "rejected",
@@ -7945,6 +8081,13 @@
 "stars": 11,
 "date": "2026-12-07",
 "recheck": "2026-12-26"
+},
+"assetraco/agent-skills": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "astandrik/local-ydb-toolkit": {
 "status": "rejected",
@@ -8028,6 +8171,12 @@
 "stars": 138,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"athevon/genjutsu": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 973,
+"date": "2026-12-08"
 },
 "athola/claude-night-market": {
 "status": "verified",
@@ -8254,6 +8403,11 @@
 "stars": 3,
 "date": "2026-12-04",
 "recheck": "2026-12-19"
+},
+"attribloom/attribloom-mcp": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
 },
 "atuinsh/atuin": {
 "status": "verified",
@@ -9127,6 +9281,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-16"
 },
+"b-editor/beutl": {
+"status": "verified",
+"reason": null,
+"stars": 1253,
+"date": "2026-12-08"
+},
 "b1rdmania/ghostclaw": {
 "status": "rejected",
 "reason": "below star floor (64)",
@@ -9186,6 +9346,12 @@
 "stars": 184,
 "date": "2026-12-04",
 "recheck": "2026-12-13"
+},
+"babylonjs/babylon.js": {
+"status": "verified",
+"reason": null,
+"stars": 26612,
+"date": "2026-12-08"
 },
 "backblaze-labs/b2-mcp": {
 "status": "rejected",
@@ -9253,6 +9419,11 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-16"
+},
+"backwrite/backwritedev": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
 },
 "bacon-delight/ecosphere-mcp": {
 "status": "rejected",
@@ -9735,6 +9906,12 @@
 "stars": 612,
 "date": "2026-12-07"
 },
+"ben-vargas/ai-sdk-provider-claude-code": {
+"status": "verified",
+"reason": null,
+"stars": 375,
+"date": "2026-12-08"
+},
 "benabens/cortex": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -9859,6 +10036,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"bernardoruz/wa-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "bernatmv/forma-mcp": {
 "status": "rejected",
@@ -10661,6 +10845,13 @@
 "stars": 491,
 "date": "2026-12-04"
 },
+"blovett80/pixeldojo-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "blowhorn-ai/blowhorn-mcp": {
 "status": "rejected",
 "reason": "below star floor (12)",
@@ -10674,6 +10865,13 @@
 "stars": 16,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"blue-reacher/bluereacher-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "blueprint-studio-ai/claude-code-asset-generator": {
 "status": "rejected",
@@ -10844,6 +11042,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-15"
 },
+"boltmcp/boltmcp": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 372,
+"date": "2026-12-08"
+},
 "bombap/tiny-agent": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -10924,6 +11128,20 @@
 "stars": 4085,
 "date": "2026-12-04"
 },
+"botanicare-dev/cutfile-preflight": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
+"botanicare-dev/pod-preflight": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
+},
 "bothireagent/bothiremcpserver": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -10943,6 +11161,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"botsrated/botsrated": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "botzrdev/dreamd": {
 "status": "rejected",
@@ -11086,6 +11311,13 @@
 "reason": "no OSI license detected",
 "stars": 6433,
 "date": "2026-12-04"
+},
+"brandon-wsc/tapclause": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "brandon82/llm-dataset-gen": {
 "status": "rejected",
@@ -11336,6 +11568,13 @@
 "reason": null,
 "stars": 564,
 "date": "2026-12-04"
+},
+"brokersocket/brokersocket-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "brosg/jishie": {
 "status": "rejected",
@@ -11756,6 +11995,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"buildpdfs-hq/buildpdfs-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "buildswithpaul/frappe_assistant_core": {
 "status": "verified",
 "reason": null,
@@ -11808,6 +12054,13 @@
 "stars": 11,
 "date": "2026-12-04",
 "recheck": "2026-12-11"
+},
+"bunnymarcus/nano-banana-3-api": {
+"status": "rejected",
+"reason": "below star floor (238)",
+"stars": 238,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "burak-atas/duyuro-mcp": {
 "status": "rejected",
@@ -11875,6 +12128,13 @@
 "stars": 2,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"butter-creatives/wrap-anything": {
+"status": "rejected",
+"reason": "below star floor (110)",
+"stars": 110,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "buyer-contour/pullrequested-site": {
 "status": "rejected",
@@ -11994,6 +12254,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-19"
+},
+"byttrade-org/free-crypto-trading-bot": {
+"status": "rejected",
+"reason": "below star floor (56)",
+"stars": 56,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "byttrade/free-crypto-trading-bot": {
 "status": "rejected",
@@ -12126,6 +12393,12 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-18"
+},
+"caipe-io/ai-platform-engineering": {
+"status": "verified",
+"reason": null,
+"stars": 459,
+"date": "2026-12-08"
 },
 "cairnremembers/cairn": {
 "status": "rejected",
@@ -12276,6 +12549,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"callco/propensa-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "callhub/callhub-mcp": {
 "status": "rejected",
 "reason": "below star floor (2)",
@@ -12408,6 +12688,13 @@
 "stars": 18478,
 "date": "2026-12-04"
 },
+"canopy-api/canopy-api-mcp": {
+"status": "rejected",
+"reason": "below star floor (4)",
+"stars": 4,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "canopy-labs/featureflip-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -12455,6 +12742,13 @@
 "reason": null,
 "stars": 303,
 "date": "2026-12-04"
+},
+"captaindns/captaindns-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "captchasio/captchasonline-mcp-server": {
 "status": "rejected",
@@ -12586,6 +12880,13 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-20"
+},
+"carrotlabsai/3gpp-scout-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "cartabinaria/ethics-in-artificial-intelligence": {
 "status": "rejected",
@@ -12837,6 +13138,13 @@
 "reason": null,
 "stars": 1495,
 "date": "2026-12-04"
+},
+"cdutsov/overpass-mcp": {
+"status": "rejected",
+"reason": "below star floor (3)",
+"stars": 3,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "cebert/examples-ai-bedrock-agent-national-parks": {
 "status": "rejected",
@@ -13279,11 +13587,25 @@
 "stars": 1356,
 "date": "2026-12-04"
 },
+"chengqing198-lang/paper-ai-detector": {
+"status": "rejected",
+"reason": "below star floor (262)",
+"stars": 262,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "chenhg5/cc-connect": {
 "status": "rejected",
 "reason": "no OSI license detected",
 "stars": 16573,
 "date": "2026-12-04"
+},
+"chenhg5/linker": {
+"status": "rejected",
+"reason": "below star floor (103)",
+"stars": 103,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "chenxiachan/textfold": {
 "status": "verified",
@@ -13316,6 +13638,13 @@
 "reason": null,
 "stars": 54129,
 "date": "2026-12-04"
+},
+"chessar-io/chessar-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "chessmovecalc-spec/chessmovecalc-mcp": {
 "status": "rejected",
@@ -13428,6 +13757,13 @@
 "reason": null,
 "stars": 318,
 "date": "2026-12-07"
+},
+"chobitsx/githalo": {
+"status": "rejected",
+"reason": "below star floor (164)",
+"stars": 164,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "choiyounggi/korea-data-suite": {
 "status": "rejected",
@@ -13771,6 +14107,13 @@
 "stars": 1181,
 "date": "2026-12-04"
 },
+"churnkey/sdk": {
+"status": "rejected",
+"reason": "below star floor (24)",
+"stars": 24,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "chuspeeism/dashi-ppt-skill": {
 "status": "verified",
 "reason": null,
@@ -13809,6 +14152,13 @@
 "stars": 286,
 "date": "2026-12-04",
 "recheck": "2026-12-19"
+},
+"cinderfi/cinderfi-mcp": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "cinderwright-ai/cinderwright-api": {
 "status": "rejected",
@@ -13855,6 +14205,12 @@
 "stars": 6,
 "date": "2026-12-04",
 "recheck": "2026-12-11"
+},
+"cisco-ai-defense/mcp-scanner": {
+"status": "verified",
+"reason": null,
+"stars": 1139,
+"date": "2026-12-08"
 },
 "cisco-open/network-sketcher": {
 "status": "verified",
@@ -13970,6 +14326,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"clankmates/ouragents-chat-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "clarisseio/python-agents": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -14030,6 +14393,12 @@
 "date": "2026-12-06",
 "recheck": "2026-12-26"
 },
+"clawdotnet/openclaw.net": {
+"status": "verified",
+"reason": null,
+"stars": 541,
+"date": "2026-12-08"
+},
 "clawgeek/mcd-nutrition-expert": {
 "status": "rejected",
 "reason": "below star floor (104)",
@@ -14088,6 +14457,12 @@
 "stars": 0,
 "date": "2026-12-05",
 "recheck": "2026-12-17"
+},
+"clearcotelabs/clearcote-browser": {
+"status": "verified",
+"reason": null,
+"stars": 301,
+"date": "2026-12-08"
 },
 "cleatdev/cleat": {
 "status": "rejected",
@@ -14166,6 +14541,13 @@
 "reason": "unpatched high/critical GHSA GHSA-3cj3-hqcr-g934,GHSA-5c57-rqjx-35g2",
 "stars": 72059,
 "date": "2026-12-04"
+},
+"clinelia-salud/clinelia-skills": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "clinicalml/co-llm": {
 "status": "rejected",
@@ -15150,6 +15532,13 @@
 "date": "2026-12-06",
 "recheck": "2026-12-18"
 },
+"collietax/plugins": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "collinsem/mazerunner": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -15273,6 +15662,12 @@
 "stars": 4,
 "date": "2026-12-04"
 },
+"community-access/accessibility-agents": {
+"status": "verified",
+"reason": null,
+"stars": 469,
+"date": "2026-12-08"
+},
 "comos-federation/comos-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -15326,6 +15721,13 @@
 "stars": 0,
 "date": "2026-12-06",
 "recheck": "2026-12-18"
+},
+"computer-agent-labs/dew": {
+"status": "rejected",
+"reason": "below star floor (119)",
+"stars": 119,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "computeruseagent/autocua": {
 "status": "verified",
@@ -15566,6 +15968,13 @@
 "stars": 8535,
 "date": "2026-12-04"
 },
+"conventional-changelog/releaser-tools": {
+"status": "rejected",
+"reason": "stale (last commit 2023-10-13)",
+"stars": 402,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "converzap/converzap-mcp": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -15684,6 +16093,12 @@
 "reason": null,
 "stars": 6650,
 "date": "2026-12-04"
+},
+"copilotkit/openintelligentui": {
+"status": "verified",
+"reason": null,
+"stars": 4364,
+"date": "2026-12-08"
 },
 "coplaydev/unity-mcp": {
 "status": "verified",
@@ -16220,6 +16635,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"creed5252/wordpress-directory-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "crenya/frappe_mcp": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -16524,6 +16946,13 @@
 "stars": 4,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"ctrlworx/ask-the-clock": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "ctxlint/ctxlint": {
 "status": "rejected",
@@ -17591,6 +18020,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"dannynewman/resolution-inc-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "dansugc/reverse-engineer-marketing": {
 "status": "verified",
 "reason": null,
@@ -17781,6 +18217,13 @@
 "reason": null,
 "stars": 523,
 "date": "2026-12-04"
+},
+"data-sniper-llc/data-sniper-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "data-transpose/sdm23": {
 "status": "rejected",
@@ -18700,6 +19143,11 @@
 "date": "2026-12-04",
 "recheck": "2026-12-19"
 },
+"delandwu/transcriptsnap": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
+},
 "delano/postman-mcp-server": {
 "status": "rejected",
 "reason": "below star floor (158)",
@@ -18940,6 +19388,13 @@
 "stars": 22185,
 "date": "2026-12-04"
 },
+"desktopsteward/desktop-steward": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "desplega-ai/agent-swarm": {
 "status": "verified",
 "reason": null,
@@ -19080,6 +19535,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"devforth/adminforth": {
+"status": "verified",
+"reason": null,
+"stars": 387,
+"date": "2026-12-08"
+},
 "devhub/devhub-cms-mcp": {
 "status": "rejected",
 "reason": "below star floor (9)",
@@ -19146,6 +19607,13 @@
 "reason": null,
 "stars": 201,
 "date": "2026-12-04"
+},
+"devlms/devlms-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "devopam/mcpg": {
 "status": "rejected",
@@ -19367,6 +19835,19 @@
 "stars": 2035,
 "date": "2026-12-04"
 },
+"dicklesworthstone/ultimate_bug_scanner": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 319,
+"date": "2026-12-08"
+},
+"dicseek/gemlatch": {
+"status": "rejected",
+"reason": "below star floor (100)",
+"stars": 100,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "dictcp/awesome-git": {
 "status": "rejected",
 "reason": "not a tool (list/tutorial/course)",
@@ -19391,6 +19872,13 @@
 "stars": 242,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"didlogic-cy/didlogic-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "didroai/sap-ui-mcp": {
 "status": "rejected",
@@ -19471,6 +19959,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-22"
+},
+"digitalpritam1/vpsgrade-vps-prices": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "digitalsamba/agent-video-toolkit": {
 "status": "verified",
@@ -20171,6 +20666,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"dominikscholz/walzer": {
+"status": "verified",
+"reason": null,
+"stars": 416,
+"date": "2026-12-08"
+},
 "domondi1/inferrail": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -20339,6 +20840,13 @@
 "stars": 382,
 "date": "2026-12-04"
 },
+"dover-intel/wetware-skill": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "downbadapp/downbad-plugin": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -20351,6 +20859,12 @@
 "reason": null,
 "stars": 2670,
 "date": "2026-12-04"
+},
+"dozybot001/intent": {
+"status": "verified",
+"reason": null,
+"stars": 316,
+"date": "2026-12-08"
 },
 "dponcedeleonf/instantneo": {
 "status": "rejected",
@@ -20646,6 +21160,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-19"
+},
+"dropslop/dropslop-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "drpcorg/drpc-agent-skills": {
 "status": "rejected",
@@ -21245,6 +21766,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"easydeploy-ai/easydeploy-ai-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "easyi18n-com/agents": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -21297,6 +21825,13 @@
 "status": "rejected",
 "reason": "repo not found",
 "date": "2026-12-06"
+},
+"ebolaboy/flight-scout-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "ebony-vinyl/dsh-our-free-model": {
 "status": "rejected",
@@ -21895,6 +22430,12 @@
 "stars": 1199,
 "date": "2026-12-04"
 },
+"eliautobot/my-virtual-office": {
+"status": "verified",
+"reason": null,
+"stars": 483,
+"date": "2026-12-08"
+},
 "elicitly/elicitly": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -21993,6 +22534,13 @@
 "reason": null,
 "stars": 7949,
 "date": "2026-12-04"
+},
+"elvarenti/google-maps-scraper-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "elysiumforge-labs/elysium-chain-mcp": {
 "status": "rejected",
@@ -22173,6 +22721,12 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-22"
+},
+"endbug/add-and-commit": {
+"status": "verified",
+"reason": null,
+"stars": 1291,
+"date": "2026-12-08"
 },
 "endeavoryen/chrome-cdp-ex": {
 "status": "rejected",
@@ -22620,6 +23174,13 @@
 "stars": 1000,
 "date": "2026-12-04"
 },
+"erkamyaman/sleepytoken": {
+"status": "rejected",
+"reason": "below star floor (114)",
+"stars": 114,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "erkamyaman/unslop-anything": {
 "status": "verified",
 "reason": null,
@@ -22632,6 +23193,12 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-22"
+},
+"erp-mafia/accounted": {
+"status": "verified",
+"reason": null,
+"stars": 517,
+"date": "2026-12-08"
 },
 "error-path/opendrs": {
 "status": "rejected",
@@ -22881,6 +23448,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"euros-cian/cian-public-guide-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
+},
 "euroscrape-eu/apify-data": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -23057,6 +23631,13 @@
 "status": "rejected",
 "reason": "repo not found",
 "date": "2026-12-07"
+},
+"everlit-audio/everlit-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "evermind-ai/everos": {
 "status": "verified",
@@ -23425,6 +24006,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"fabco63/worked-mcp-registry": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "fabianschurig/bitbucket-cli": {
 "status": "rejected",
@@ -24082,6 +24670,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-16"
 },
+"fernando-menendez/recao-mcp": {
+"status": "rejected",
+"reason": "archived",
+"stars": 0,
+"date": "2026-12-08"
+},
 "ferodrigop/forge": {
 "status": "rejected",
 "reason": "below star floor (29)",
@@ -24241,6 +24835,13 @@
 "date": "2026-12-07",
 "recheck": "2026-12-20"
 },
+"fifth-room/fifthroom-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "figranium/browsers": {
 "status": "verified",
 "reason": null,
@@ -24266,6 +24867,13 @@
 "reason": null,
 "stars": 46968,
 "date": "2026-12-04"
+},
+"fileverity/fileverity-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "finaegis/core-banking-prototype-laravel": {
 "status": "verified",
@@ -24468,6 +25076,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-12"
 },
+"five-nines-io/fivenines_mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "fixture-inc/swarmatory": {
 "status": "rejected",
 "reason": "below star floor (8)",
@@ -24518,6 +25133,13 @@
 "stars": 2,
 "date": "2026-12-04",
 "recheck": "2026-12-16"
+},
+"flashalpha-lab/flashalpha-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "flashintelligence/flash-venture-intelligence-mcp": {
 "status": "rejected",
@@ -24592,6 +25214,13 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-13"
+},
+"fliclabs/clipsmartai-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "fliclabs/mcpmails": {
 "status": "rejected",
@@ -24977,6 +25606,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-21"
 },
+"foresmedia/fundingdata-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
+},
 "forestrie/mcp-register": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -25113,6 +25749,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-13"
 },
+"fortisil/gateco-sdk-python": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "fortography/prism-download-manager": {
 "status": "verified",
 "reason": null,
@@ -25178,6 +25821,13 @@
 "stars": 0,
 "date": "2026-12-05",
 "recheck": "2026-12-14"
+},
+"founden-bot/glp1-price-index": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "founden-bot/peoplesearch-mcp": {
 "status": "rejected",
@@ -25272,6 +25922,13 @@
 "reason": "not a tool (list/tutorial/course)",
 "stars": 0,
 "date": "2026-12-04"
+},
+"francosae/maneki-vfx": {
+"status": "rejected",
+"reason": "below star floor (104)",
+"stars": 104,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "frani/turnosx": {
 "status": "rejected",
@@ -25523,6 +26180,16 @@
 "date": "2026-12-04",
 "recheck": "2026-12-23"
 },
+"fullstackragab/cvpress.app": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
+},
+"fullstackragab/nimbralis": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
+},
 "fullstacktard/fundedlytics-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -25548,6 +26215,12 @@
 "stars": 207,
 "date": "2026-12-04",
 "recheck": "2026-12-14"
+},
+"furkan/dockerlings": {
+"status": "verified",
+"reason": null,
+"stars": 1045,
+"date": "2026-12-08"
 },
 "furongjun-1999/dsh-memory": {
 "status": "verified",
@@ -25612,6 +26285,12 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-21"
+},
+"fwdai/rowel": {
+"status": "verified",
+"reason": null,
+"stars": 1068,
+"date": "2026-12-08"
 },
 "fyzugx/desk": {
 "status": "verified",
@@ -26400,6 +27079,13 @@
 "stars": 3,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"georgi/dsp-for-vibecoders": {
+"status": "rejected",
+"reason": "below star floor (116)",
+"stars": 116,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "gepa-ai/gepa": {
 "status": "verified",
@@ -27532,6 +28218,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"gogochimp/rubric-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "gogoymh/auto-ontology-mcp": {
 "status": "verified",
 "reason": null,
@@ -27750,6 +28443,12 @@
 "reason": null,
 "stars": 6491,
 "date": "2026-12-04"
+},
+"google/anneal": {
+"status": "verified",
+"reason": null,
+"stars": 646,
+"date": "2026-12-08"
 },
 "google/elephant-goldfish-model": {
 "status": "verified",
@@ -28033,6 +28732,13 @@
 "stars": 0,
 "date": "2026-12-06",
 "recheck": "2026-12-19"
+},
+"grantsights/grantsights-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "grantstamp/grantstamp": {
 "status": "rejected",
@@ -28705,6 +29411,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"hachly/mados": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "hackathon-raptors/hackathon-raptors-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -29028,6 +29741,13 @@
 "stars": 1016,
 "date": "2026-12-05"
 },
+"harborcommunity/harbor": {
+"status": "rejected",
+"reason": "below star floor (173)",
+"stars": 173,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "harborrank/harborrank-skills": {
 "status": "rejected",
 "reason": "below star floor (2)",
@@ -29192,6 +29912,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"hasdata/baidu-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "hasdata/facebook-mcp": {
 "status": "rejected",
 "reason": "below star floor (8)",
@@ -29213,12 +29940,33 @@
 "date": "2026-12-07",
 "recheck": "2026-12-18"
 },
+"hasdata/skyscanner-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "hasdata/tiktok-mcp": {
 "status": "rejected",
 "reason": "below star floor (12)",
 "stars": 12,
 "date": "2026-12-07",
 "recheck": "2026-12-22"
+},
+"hasdata/tiktok-shop-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
+},
+"hasdata/trustpilot-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "hasdata/youtube-mcp": {
 "status": "rejected",
@@ -29534,6 +30282,13 @@
 "stars": 6304,
 "date": "2026-12-04"
 },
+"helixbox/pubfi-docs": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "helixdb/helix-foundry": {
 "status": "verified",
 "reason": null,
@@ -29836,6 +30591,12 @@
 "stars": 972,
 "date": "2026-12-04"
 },
+"hexeption/mcp-reborn": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 1586,
+"date": "2026-12-08"
+},
 "hexitex/mcp-backup-server": {
 "status": "rejected",
 "reason": "below star floor (13)",
@@ -29886,6 +30647,12 @@
 "reason": null,
 "stars": 95737,
 "date": "2026-12-04"
+},
+"heygen-com/skills": {
+"status": "verified",
+"reason": null,
+"stars": 592,
+"date": "2026-12-08"
 },
 "heyifebuilds/sift": {
 "status": "rejected",
@@ -29975,6 +30742,13 @@
 "stars": 1672,
 "date": "2026-12-04"
 },
+"hi-harness/hi-harness": {
+"status": "rejected",
+"reason": "below star floor (191)",
+"stars": 191,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "hi0001234d/nexpath": {
 "status": "verified",
 "reason": null,
@@ -30044,6 +30818,13 @@
 "reason": null,
 "stars": 508,
 "date": "2026-12-04"
+},
+"hiiiocg/yugodo-live": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "hileamlakb/prims": {
 "status": "rejected",
@@ -30362,6 +31143,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-17"
 },
+"honojs/cli": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 369,
+"date": "2026-12-08"
+},
 "hookdeck/hookdeck-cli": {
 "status": "verified",
 "reason": null,
@@ -30374,6 +31161,13 @@
 "stars": 32,
 "date": "2026-12-04",
 "recheck": "2026-12-14"
+},
+"horace-maxwell/factpack": {
+"status": "rejected",
+"reason": "below star floor (100)",
+"stars": 100,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "horace-maxwell/horosa-skill": {
 "status": "verified",
@@ -31380,6 +32174,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-11"
 },
+"iduuck/systomic": {
+"status": "rejected",
+"reason": "below star floor (114)",
+"stars": 114,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "ieranama/discomcp": {
 "status": "rejected",
 "reason": "below star floor (4)",
@@ -31640,6 +32441,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-11"
 },
+"im-xiangda-li/proxmoxmcp-plus": {
+"status": "verified",
+"reason": null,
+"stars": 686,
+"date": "2026-12-08"
+},
 "im4codes/imcodes": {
 "status": "rejected",
 "reason": "no OSI license detected",
@@ -31797,6 +32604,12 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"import-ai/omnibox": {
+"status": "verified",
+"reason": null,
+"stars": 1579,
+"date": "2026-12-08"
 },
 "imprezahost/impreza-mcp": {
 "status": "rejected",
@@ -32233,6 +33046,13 @@
 "stars": 492,
 "date": "2026-12-05"
 },
+"intergrado/diacraft": {
+"status": "rejected",
+"reason": "below star floor (21)",
+"stars": 21,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "internet-court/internet-court-skill": {
 "status": "rejected",
 "reason": "no OSI license detected",
@@ -32280,6 +33100,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"inthhq/inth-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "intigraph/quipu": {
 "status": "rejected",
 "reason": "below star floor (21)",
@@ -32312,6 +33139,12 @@
 "stars": 44,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"intuitem/ciso-assistant-community": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 4731,
+"date": "2026-12-08"
 },
 "intuition-box/arp": {
 "status": "rejected",
@@ -33617,6 +34450,12 @@
 "date": "2026-12-07",
 "recheck": "2026-12-14"
 },
+"jaywcjlove/github-rank": {
+"status": "verified",
+"reason": null,
+"stars": 2325,
+"date": "2026-12-08"
+},
 "jazzenchen/agent-hud-open": {
 "status": "verified",
 "reason": null,
@@ -33823,6 +34662,11 @@
 "status": "rejected",
 "reason": "repo not found",
 "date": "2026-12-06"
+},
+"jeremynashrei/skipshit": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
 },
 "jerhadf/linear-mcp-server": {
 "status": "rejected",
@@ -34167,6 +35011,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"jinchenma94/jinchenma-ai-video-editing": {
+"status": "rejected",
+"reason": "below star floor (102)",
+"stars": 102,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "jindonggu/awesome-prompting-on-vision-language-model": {
 "status": "rejected",
 "reason": "not a tool (list/tutorial/course)",
@@ -34392,6 +35243,13 @@
 "reason": "archived",
 "stars": 1486,
 "date": "2026-12-04"
+},
+"joaosantos99/figcraft-snapshot": {
+"status": "rejected",
+"reason": "below star floor (133)",
+"stars": 133,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
 },
 "joaquinwaluk600227/virtual-card-usdt-security-auditing-red-team-ai-agents-vcc": {
 "status": "rejected",
@@ -35336,6 +36194,13 @@
 "stars": 522,
 "date": "2026-12-04"
 },
+"justinrainbow/azlex": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "justjlee/omnarai-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -35497,6 +36362,12 @@
 "reason": null,
 "stars": 8498,
 "date": "2026-12-04"
+},
+"kaanozhan/frame": {
+"status": "verified",
+"reason": null,
+"stars": 463,
+"date": "2026-12-08"
 },
 "kabumetrics/edinet-mcp-server": {
 "status": "rejected",
@@ -35667,6 +36538,20 @@
 "date": "2026-12-04",
 "recheck": "2026-12-19"
 },
+"kaneliu120/opendata-best-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
+},
+"kaneliu120/opendata-best-web-data-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "kangchanghwan/only_ai_project": {
 "status": "rejected",
 "reason": "below star floor (3)",
@@ -35686,6 +36571,13 @@
 "reason": "no OSI license detected",
 "stars": 778,
 "date": "2026-12-04"
+},
+"kaomei/explainer-video": {
+"status": "rejected",
+"reason": "below star floor (117)",
+"stars": 117,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "kapicorp/kapitan": {
 "status": "verified",
@@ -35731,6 +36623,12 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-24"
+},
+"karpeleslab/teamclaude": {
+"status": "verified",
+"reason": null,
+"stars": 553,
+"date": "2026-12-08"
 },
 "karthikponna/tryboxi": {
 "status": "rejected",
@@ -36000,6 +36898,34 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"kelin-studio/chatfairy-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
+"kelin-studio/makanbox-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
+"kelin-studio/nus-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
+},
+"kelin-studio/viza-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "kellyiq/kellyiq-examples": {
 "status": "rejected",
 "reason": "repo not found",
@@ -36017,6 +36943,13 @@
 "reason": null,
 "stars": 365,
 "date": "2026-12-06"
+},
+"kelovapp/design-md": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "kelvoagents/kelvo": {
 "status": "rejected",
@@ -36149,6 +37082,12 @@
 "reason": null,
 "stars": 20090,
 "date": "2026-12-04"
+},
+"keptinventory/kept": {
+"status": "verified",
+"reason": null,
+"stars": 692,
+"date": "2026-12-08"
 },
 "keras-team/keras-cv": {
 "status": "rejected",
@@ -36993,6 +37932,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-24"
 },
+"komako-workshop/stringers": {
+"status": "verified",
+"reason": null,
+"stars": 513,
+"date": "2026-12-08"
+},
 "komdosh/komnet": {
 "status": "rejected",
 "reason": "below star floor (8)",
@@ -37191,6 +38136,13 @@
 "stars": 118,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"krisnafirdaus/footballpricer-polymarket-scanner": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "krispuckett/rounds": {
 "status": "rejected",
@@ -38040,6 +38992,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"landmine227/viltrox-lens-database": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "lanekingsbery/open-task-relay-public": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -38523,6 +39482,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-13"
 },
+"ldjx7/multi-agent-account-manager": {
+"status": "verified",
+"reason": null,
+"stars": 708,
+"date": "2026-12-08"
+},
 "lead788/apick-mcp": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -38671,6 +39636,13 @@
 "stars": 3,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"legitimate-apps/attribloom-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "legitimate-apps/certified-mail-sender-agent": {
 "status": "rejected",
@@ -38904,6 +39876,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-15"
 },
+"lesnyak-cyber/qiksy-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "lespaceman/agent-web-interface": {
 "status": "rejected",
 "reason": "below star floor (19)",
@@ -39133,6 +40112,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-23"
+},
+"lianex-ai/lianex-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "liangwesley/pika-labs-2-1": {
 "status": "rejected",
@@ -40884,6 +41870,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"machina-exm/machinas-ugc-studio": {
+"status": "rejected",
+"reason": "below star floor (192)",
+"stars": 192,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "machina-sports/sports-skills": {
 "status": "verified",
 "reason": null,
@@ -40990,6 +41983,13 @@
 "stars": 924,
 "date": "2026-12-04"
 },
+"magelegal/mage-dataroom-cli": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "magicapple123/workbuddy-shift": {
 "status": "rejected",
 "reason": "below star floor (105)",
@@ -41008,6 +42008,13 @@
 "reason": null,
 "stars": 9710,
 "date": "2026-12-04"
+},
+"mahad-007/launch-videos-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "mahanuj/mcp-multi-db": {
 "status": "rejected",
@@ -41081,6 +42088,12 @@
 "stars": 66,
 "date": "2026-12-04",
 "recheck": "2026-12-11"
+},
+"mailmanapi/examples": {
+"status": "rejected",
+"reason": "not a tool (list/tutorial/course)",
+"stars": 0,
+"date": "2026-12-08"
 },
 "mailslurp/mailslurp-mcp": {
 "status": "rejected",
@@ -41441,6 +42454,13 @@
 "reason": null,
 "stars": 372,
 "date": "2026-12-04"
+},
+"mamura66/pastclimate-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "manaflow-ai/cmux": {
 "status": "rejected",
@@ -42211,6 +43231,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"matiasbattocchia/open-bsp-api": {
+"status": "verified",
+"reason": null,
+"stars": 683,
+"date": "2026-12-08"
+},
 "matlab/matlab-mcp-server": {
 "status": "rejected",
 "reason": "no OSI license detected",
@@ -42542,6 +43568,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"mazdek-stack/mazdek-ai-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "mbailey/voicemode": {
 "status": "verified",
@@ -43397,6 +44430,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-15"
 },
+"mibgb65-cloud/omnimail-app": {
+"status": "rejected",
+"reason": "below star floor (109)",
+"stars": 109,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "michael-denyer/pstack-claude": {
 "status": "verified",
 "reason": null,
@@ -43430,6 +44470,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-16"
 },
+"michaelheina/threejs-cinematic-skill-for-agents": {
+"status": "rejected",
+"reason": "below star floor (100)",
+"stars": 100,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "michaelkinsy/pig": {
 "status": "verified",
 "reason": null,
@@ -43461,6 +44508,13 @@
 "reason": "no OSI license detected",
 "stars": 1599,
 "date": "2026-12-04"
+},
+"michaelzhao9/cms-harness": {
+"status": "rejected",
+"reason": "below star floor (108)",
+"stars": 108,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "michalparkola/tapestry-skills-for-claude-code": {
 "status": "rejected",
@@ -44022,6 +45076,13 @@
 "reason": "repo not found",
 "date": "2026-12-04"
 },
+"mindmetricshq/mindmetrics-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "mindmuxai/brain.md": {
 "status": "verified",
 "reason": null,
@@ -44111,6 +45172,20 @@
 "reason": "below star floor (22)",
 "stars": 22,
 "date": "2026-12-04",
+"recheck": "2026-12-24"
+},
+"mingyi-blog/lingyin-agent-tools": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
+"mingzi206-gh/gembridge": {
+"status": "rejected",
+"reason": "below star floor (104)",
+"stars": 104,
+"date": "2026-12-08",
 "recheck": "2026-12-24"
 },
 "minh141120/awesome-homelab": {
@@ -44444,6 +45519,13 @@
 "stars": 963,
 "date": "2026-12-04"
 },
+"mixel-games/mixel-desktop": {
+"status": "rejected",
+"reason": "below star floor (115)",
+"stars": 115,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "mixelpixx/kicad-mcp-server": {
 "status": "verified",
 "reason": null,
@@ -44534,6 +45616,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-13"
+},
+"mkro11/everymkr": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "mksglu/context-mode": {
 "status": "rejected",
@@ -45180,6 +46269,13 @@
 "stars": 230,
 "date": "2026-12-04"
 },
+"monishsoundarraj/tomesphere": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "monitorjbl/pr-harmony": {
 "status": "rejected",
 "reason": "below star floor (30)",
@@ -45248,6 +46344,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"moonlight-clues/moonlight": {
+"status": "rejected",
+"reason": "below star floor (3)",
+"stars": 3,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "moonshotai/kimi-code": {
 "status": "verified",
 "reason": null,
@@ -45273,6 +46376,13 @@
 "stars": 0,
 "date": "2026-12-05",
 "recheck": "2026-12-18"
+},
+"mora-ai-content-studio/mora-claude-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "morabdiego/ar-macro-mcp": {
 "status": "rejected",
@@ -45384,6 +46494,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-17"
 },
+"mostra-dev/mostra": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "motaghi/yggdrasil": {
 "status": "rejected",
 "reason": "below star floor (103)",
@@ -45429,6 +46546,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-13"
+},
+"movekit-dev/mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
 },
 "movstox/lazy-toggl-mcp": {
 "status": "rejected",
@@ -45838,6 +46962,13 @@
 "reason": "repo not found",
 "date": "2026-12-04"
 },
+"mud-studio/markpin-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "mudler/localai": {
 "status": "verified",
 "reason": null,
@@ -46206,6 +47337,13 @@
 "reason": null,
 "stars": 581,
 "date": "2026-12-06"
+},
+"mynetfreedom/readiness-compass-antigravity-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
 },
 "myntra/pipeline": {
 "status": "rejected",
@@ -46812,6 +47950,13 @@
 "stars": 685,
 "date": "2026-12-07"
 },
+"neil-mcd/distribution-engineer-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "neilberkman/ccrider": {
 "status": "verified",
 "reason": null,
@@ -47249,6 +48394,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"neuron-core/neuron-ai": {
+"status": "verified",
+"reason": null,
+"stars": 2196,
+"date": "2026-12-08"
+},
 "neurotecheducationproject/resources": {
 "status": "rejected",
 "reason": "not a tool (list/tutorial/course)",
@@ -47314,6 +48465,13 @@
 "stars": 18,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"nexsus-com-au/nexsus-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "nextlevelbuilder/goclaw": {
 "status": "rejected",
@@ -47762,6 +48920,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"nimbus318/dsh-niuma-broker": {
+"status": "rejected",
+"reason": "below star floor (102)",
+"stars": 102,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "nimbuscloud-ai/suss": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -47844,6 +49009,12 @@
 "reason": "not a tool (list/tutorial/course)",
 "stars": 7945,
 "date": "2026-12-04"
+},
+"nirholas/three.ws": {
+"status": "verified",
+"reason": null,
+"stars": 305,
+"date": "2026-12-08"
 },
 "nirholas/xactions": {
 "status": "verified",
@@ -48212,6 +49383,34 @@
 "date": "2026-12-07",
 "recheck": "2026-12-16"
 },
+"northkeellabs/brand-mcp-sample": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
+},
+"northkeellabs/diskdelta": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
+},
+"northkeellabs/lacrm-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
+},
+"northkeellabs/lacrm-mcp-remote": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "noskillish/bankmcp": {
 "status": "verified",
 "reason": null,
@@ -48330,6 +49529,13 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"nowincode/nowincode": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "noworneverev/graphrag-visualizer": {
 "status": "rejected",
@@ -48628,6 +49834,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-24"
 },
+"nvidia/geonemo": {
+"status": "rejected",
+"reason": "below star floor (277)",
+"stars": 277,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "nvidia/metropolis-nim-workflows": {
 "status": "rejected",
 "reason": "below star floor (202)",
@@ -48677,6 +49890,12 @@
 "reason": null,
 "stars": 28775,
 "date": "2026-12-04"
+},
+"nvidia/tensorrt-model-connect": {
+"status": "verified",
+"reason": null,
+"stars": 308,
+"date": "2026-12-08"
 },
 "nvisosecurity/cyber-security-llm-agents": {
 "status": "rejected",
@@ -49091,6 +50310,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-13"
+},
+"offensive360/mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "official-elinas/zeus-llm-trainer": {
 "status": "rejected",
@@ -49929,6 +51155,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-16"
 },
+"openbnb-org/mcp-server-airbnb": {
+"status": "verified",
+"reason": null,
+"stars": 573,
+"date": "2026-12-08"
+},
 "openboxskill/openbox-mcp": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -50460,6 +51692,13 @@
 "stars": 31957,
 "date": "2026-12-04"
 },
+"orangeorcadraws/gemini-chan-antigravity-pet": {
+"status": "rejected",
+"reason": "below star floor (181)",
+"stars": 181,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "orangeproai/orangepro-mcp": {
 "status": "rejected",
 "reason": "below star floor (21)",
@@ -50655,6 +51894,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-12"
 },
+"ortusclub/linkedvelocity-agent": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "orwa-mahmoud/nightshift": {
 "status": "verified",
 "reason": null,
@@ -50732,6 +51978,12 @@
 "reason": null,
 "stars": 8034,
 "date": "2026-12-04"
+},
+"osmates/osmates": {
+"status": "verified",
+"reason": null,
+"stars": 350,
+"date": "2026-12-08"
 },
 "osodevops/keito-mcp": {
 "status": "rejected",
@@ -51058,6 +52310,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-21"
 },
+"owwzo/cute-agent": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 311,
+"date": "2026-12-08"
+},
 "oxforce/china-tax-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -51186,6 +52444,13 @@
 "reason": null,
 "stars": 354,
 "date": "2026-12-06"
+},
+"pageree/mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "pagespool-com/pagespool": {
 "status": "rejected",
@@ -51322,6 +52587,13 @@
 "reason": "below star floor (1)",
 "stars": 1,
 "date": "2026-12-04",
+"recheck": "2026-12-18"
+},
+"pandanpc-inc/mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
 "recheck": "2026-12-18"
 },
 "panniantong/agent-reach": {
@@ -51970,6 +53242,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"perfbee/perfbee-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "perfinai/perfinai-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -52077,6 +53356,13 @@
 "stars": 34,
 "date": "2026-12-04",
 "recheck": "2026-12-21"
+},
+"peteroooooooo/remote-control": {
+"status": "rejected",
+"reason": "below star floor (166)",
+"stars": 166,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "peters/horizon": {
 "status": "verified",
@@ -52398,6 +53684,13 @@
 "stars": 191,
 "date": "2026-12-04"
 },
+"pierre-borckmans/clove": {
+"status": "rejected",
+"reason": "below star floor (113)",
+"stars": 113,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "pierrebrunelle/mcp-server-openai": {
 "status": "rejected",
 "reason": "below star floor (84)",
@@ -52415,6 +53708,13 @@
 "status": "rejected",
 "reason": "repo not found",
 "date": "2026-12-04"
+},
+"piers-fawkes/fodda-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "pieterjooste/agent-mediate": {
 "status": "rejected",
@@ -54045,6 +55345,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-16"
 },
+"pipsocket/mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "pironjulien/nexusandroid": {
 "status": "rejected",
 "reason": "below star floor (3)",
@@ -54189,6 +55496,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"pku-dair/autosci": {
+"status": "verified",
+"reason": null,
+"stars": 1744,
+"date": "2026-12-08"
+},
 "plagiarismcheckerx/mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -54216,6 +55529,13 @@
 "stars": 15937,
 "date": "2026-12-04",
 "recheck": "2026-12-23"
+},
+"plandl/plandl": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "planetscale/cli": {
 "status": "verified",
@@ -54274,6 +55594,12 @@
 "reason": null,
 "stars": 1196,
 "date": "2026-12-04"
+},
+"playa-cyrene/cyrene-agent": {
+"status": "verified",
+"reason": null,
+"stars": 830,
+"date": "2026-12-08"
 },
 "player-yn/browserkitten": {
 "status": "verified",
@@ -54386,6 +55712,13 @@
 "reason": "no OSI license detected",
 "stars": 1268,
 "date": "2026-12-04"
+},
+"pocketbasecloud/mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "pocketpaw/pocketpaw": {
 "status": "verified",
@@ -54539,6 +55872,13 @@
 "date": "2026-12-05",
 "recheck": "2026-12-22"
 },
+"pomexplica/amazon-br-scraper": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
+},
 "pomexplica/amazon-coupon-checker": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -54553,6 +55893,13 @@
 "date": "2026-12-05",
 "recheck": "2026-12-18"
 },
+"pomexplica/americanas-carrefour-cea-scraper": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
+},
 "pomexplica/apify-nsfw-image-detector": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -54566,6 +55913,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"pomexplica/casas-bahia-ponto-extra-scraper": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "pomexplica/douyin-scraper": {
 "status": "rejected",
@@ -54665,6 +56019,13 @@
 "date": "2026-12-05",
 "recheck": "2026-12-20"
 },
+"pomexplica/kabum-scraper": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
 "pomexplica/keyword-search-volume": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -54713,6 +56074,13 @@
 "stars": 0,
 "date": "2026-12-05",
 "recheck": "2026-12-18"
+},
+"pomexplica/magalu-scraper": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "pomexplica/mercadolibre-scraper": {
 "status": "rejected",
@@ -55016,6 +56384,12 @@
 "reason": null,
 "stars": 328,
 "date": "2026-12-04"
+},
+"powmcp/mcp-server-guide": {
+"status": "rejected",
+"reason": "archived",
+"stars": 0,
+"date": "2026-12-08"
 },
 "poyrazemun/pestrail": {
 "status": "rejected",
@@ -55627,6 +57001,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"proofofstock/proof-of-stock": {
+"status": "rejected",
+"reason": "below star floor (13)",
+"stars": 13,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "proofpane/releases": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -55640,6 +57021,13 @@
 "stars": 0,
 "date": "2026-12-06",
 "recheck": "2026-12-16"
+},
+"propertyapihub/propertyapihub-skills": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
 },
 "proplineapi/propline-mcp": {
 "status": "rejected",
@@ -56057,6 +57445,13 @@
 "stars": 23,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"pyscaffold/pyscaffold": {
+"status": "rejected",
+"reason": "stale (last commit 2024-10-08)",
+"stars": 2256,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "pyspur-dev/pyspur": {
 "status": "rejected",
@@ -57551,6 +58946,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-24"
 },
+"recordist-app/gateway": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "recursechat/mcp-server-apple-shortcuts": {
 "status": "rejected",
 "reason": "stale (last commit 2024-12-22)",
@@ -57919,6 +59321,12 @@
 "stars": 4155,
 "date": "2026-12-04"
 },
+"remorses/usecomputer": {
+"status": "verified",
+"reason": null,
+"stars": 353,
+"date": "2026-12-08"
+},
 "rendeverance/toolfunnel": {
 "status": "rejected",
 "reason": "below star floor (40)",
@@ -57959,6 +59367,13 @@
 "stars": 172,
 "date": "2026-12-04",
 "recheck": "2026-12-24"
+},
+"rentseek/rentseek-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "renzheng0415/open-shenloushi-mcp": {
 "status": "rejected",
@@ -58437,6 +59852,13 @@
 "stars": 817,
 "date": "2026-12-04"
 },
+"riseandignite/minimail": {
+"status": "rejected",
+"reason": "below star floor (30)",
+"stars": 30,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "rishabh-bansal/gitstart": {
 "status": "rejected",
 "reason": "not a tool (list/tutorial/course)",
@@ -58456,6 +59878,12 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-21"
+},
+"ritonchain/awesome-claude-trading": {
+"status": "rejected",
+"reason": "not a tool (list/tutorial/course)",
+"stars": 174,
+"date": "2026-12-08"
 },
 "rivet-dev/rivet": {
 "status": "verified",
@@ -58537,6 +59965,12 @@
 "reason": null,
 "stars": 5785,
 "date": "2026-12-04"
+},
+"rlinf/rpent": {
+"status": "verified",
+"reason": null,
+"stars": 1866,
+"date": "2026-12-08"
 },
 "rllm-org/rllm": {
 "status": "verified",
@@ -58676,6 +60110,12 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"roboterax/fast-rua": {
+"status": "verified",
+"reason": null,
+"stars": 334,
+"date": "2026-12-08"
 },
 "rociiu/talorys": {
 "status": "verified",
@@ -59074,6 +60514,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-23"
+},
+"rubics-code/loggerhead-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
 },
 "rubilax84/codeglance": {
 "status": "rejected",
@@ -59896,6 +61343,13 @@
 "stars": 143,
 "date": "2026-12-04"
 },
+"sandbox-vc-studio/sandbox-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "sandboxrouting/sandboxrouting": {
 "status": "rejected",
 "reason": "below star floor (4)",
@@ -59909,6 +61363,13 @@
 "stars": 158,
 "date": "2026-12-04",
 "recheck": "2026-12-11"
+},
+"sander24/concert-setlists-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "sandrogt/kg-llm-prompting": {
 "status": "rejected",
@@ -60373,6 +61834,13 @@
 "reason": "repo not found",
 "date": "2026-12-07"
 },
+"schooldigger/schooldigger-mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
+},
 "schrodinger01/vps-radar": {
 "status": "rejected",
 "reason": "repo not found",
@@ -60391,6 +61859,13 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"sciencegradient/shoal": {
+"status": "rejected",
+"reason": "below star floor (101)",
+"stars": 101,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "scir-hi/huatuo-llama-med-chinese": {
 "status": "rejected",
@@ -60471,6 +61946,13 @@
 "stars": 3,
 "date": "2026-12-04",
 "recheck": "2026-12-17"
+},
+"scrapeunblocker/scrapeunblocker-mcp-remote": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
 },
 "scrapezy/mcp": {
 "status": "rejected",
@@ -60984,6 +62466,13 @@
 "stars": 322,
 "date": "2026-12-04"
 },
+"septena/mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "sequenzy/mcp": {
 "status": "rejected",
 "reason": "below star floor (4)",
@@ -61231,6 +62720,12 @@
 "reason": null,
 "stars": 6128,
 "date": "2026-12-04"
+},
+"shafthq/shaft_engine": {
+"status": "verified",
+"reason": null,
+"stars": 426,
+"date": "2026-12-08"
 },
 "shahabazdev/inxmail-mcp": {
 "status": "rejected",
@@ -61655,6 +63150,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-11"
 },
+"shoplist-org/shoplist-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "shopsavvy/shopsavvy-mcp-server": {
 "status": "rejected",
 "reason": "below star floor (10)",
@@ -62078,6 +63580,13 @@
 "stars": 741,
 "date": "2026-12-04",
 "recheck": "2026-12-24"
+},
+"simplecold-com/simplecold-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-15"
 },
 "simplemem/simplemem-mcp": {
 "status": "rejected",
@@ -63461,6 +64970,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"specway/specway-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-23"
+},
 "speedwarnsf/scenef-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -63544,6 +65060,13 @@
 "stars": 0,
 "date": "2026-12-04",
 "recheck": "2026-12-16"
+},
+"sports-data-hq/college-sports-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
 },
 "sports-data-hq/dunkapi-mcp": {
 "status": "rejected",
@@ -63800,6 +65323,13 @@
 "stars": 1916,
 "date": "2026-12-04"
 },
+"squallydev-admin/squally-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "square/square-mcp-server": {
 "status": "rejected",
 "reason": "below star floor (112)",
@@ -63813,6 +65343,12 @@
 "stars": 3,
 "date": "2026-12-04",
 "recheck": "2026-12-20"
+},
+"squirrelscan/squirrelscan": {
+"status": "verified",
+"reason": null,
+"stars": 345,
+"date": "2026-12-08"
 },
 "sr-dash/heliofleet-mcp": {
 "status": "rejected",
@@ -64269,6 +65805,12 @@
 "stars": 6057,
 "date": "2026-12-04"
 },
+"stefanzweifel/git-auto-commit-action": {
+"status": "verified",
+"reason": null,
+"stars": 2589,
+"date": "2026-12-08"
+},
 "steipete/agent-scripts": {
 "status": "verified",
 "reason": null,
@@ -64341,6 +65883,13 @@
 "stars": 21,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"stets-app/plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
 },
 "stevehuang0115/crewly": {
 "status": "rejected",
@@ -64435,6 +65984,13 @@
 "stars": 19547,
 "date": "2026-12-04",
 "recheck": "2026-12-14"
+},
+"stiven-skyward/mekia-connect": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "stjmelliott/strong-tower-freight-mcp": {
 "status": "rejected",
@@ -64611,6 +66167,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-19"
 },
+"strategyconnect/webcite-mcp-server": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "stratosphereips/netsecgame": {
 "status": "rejected",
 "reason": "below star floor (69)",
@@ -64624,6 +66187,13 @@
 "stars": 86,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"streamingtelligence/clothodb": {
+"status": "rejected",
+"reason": "below star floor (115)",
+"stars": 115,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "streamthoughts/jikkou": {
 "status": "verified",
@@ -64712,6 +66282,13 @@
 "reason": null,
 "stars": 516,
 "date": "2026-12-04"
+},
+"styloviz/styloviz": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
 },
 "styro13/synnex_symphony": {
 "status": "rejected",
@@ -64883,6 +66460,13 @@
 "stars": 8,
 "date": "2026-12-04",
 "recheck": "2026-12-22"
+},
+"sungkue/formframe": {
+"status": "rejected",
+"reason": "below star floor (104)",
+"stars": 104,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
 },
 "sunlemuria/opengptandbeyond": {
 "status": "rejected",
@@ -65102,6 +66686,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-22"
 },
+"sv-number/mcp-server": {
+"status": "verified",
+"reason": null,
+"stars": 429,
+"date": "2026-12-08"
+},
 "svanboxel/organization-workflows": {
 "status": "rejected",
 "reason": "below star floor (136)",
@@ -65217,6 +66807,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-18"
 },
+"swcarpentry/git-novice": {
+"status": "rejected",
+"reason": "no OSI license detected",
+"stars": 379,
+"date": "2026-12-08"
+},
 "swe-agent/mini-swe-agent": {
 "status": "rejected",
 "reason": "stale (last commit 2026-09-03)",
@@ -65278,6 +66874,13 @@
 "stars": 366,
 "date": "2026-12-04"
 },
+"sword-new-new/gemini-bridge": {
+"status": "rejected",
+"reason": "below star floor (104)",
+"stars": 104,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "swordpdf/ps5sx2": {
 "status": "verified",
 "reason": null,
@@ -65336,6 +66939,13 @@
 "stars": 120,
 "date": "2026-12-05",
 "recheck": "2026-12-23"
+},
+"sylvia92yow-arch/stellarepic-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
 },
 "symbol-zy/card_games_for_mcts-ann_ai": {
 "status": "rejected",
@@ -65612,6 +67222,11 @@
 "stars": 484,
 "date": "2026-12-04"
 },
+"talernaokiabe3/coinstack-mcp": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
+},
 "talha-ali-5365/instantrun": {
 "status": "rejected",
 "reason": "below star floor (4)",
@@ -65660,6 +67275,13 @@
 "stars": 1,
 "date": "2026-12-04"
 },
+"tandemclick/tandemclick": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "tangence-app/tangence": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -65705,6 +67327,12 @@
 "stars": 1,
 "date": "2026-12-05",
 "recheck": "2026-12-23"
+},
+"tanstack/ai": {
+"status": "verified",
+"reason": null,
+"stars": 3418,
+"date": "2026-12-08"
 },
 "tanthanhkaka01/dba-brain": {
 "status": "rejected",
@@ -65936,6 +67564,13 @@
 "stars": 0,
 "date": "2026-12-06",
 "recheck": "2026-12-19"
+},
+"team-markmesh/mark_mesh_skill": {
+"status": "rejected",
+"reason": "below star floor (6)",
+"stars": 6,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "team-openpm/workgpt": {
 "status": "rejected",
@@ -66583,6 +68218,12 @@
 "stars": 16869,
 "date": "2026-12-04"
 },
+"the-snowpear/omp-studio": {
+"status": "verified",
+"reason": null,
+"stars": 305,
+"date": "2026-12-08"
+},
 "the-swarm-corporation/agentos": {
 "status": "rejected",
 "reason": "below star floor (32)",
@@ -66931,6 +68572,12 @@
 "stars": 1108,
 "date": "2026-12-04"
 },
+"thetahealth/health-agent-environment": {
+"status": "verified",
+"reason": null,
+"stars": 316,
+"date": "2026-12-08"
+},
 "thetahealth/mirobody": {
 "status": "verified",
 "reason": null,
@@ -67180,6 +68827,12 @@
 "stars": 165,
 "date": "2026-12-04",
 "recheck": "2026-12-16"
+},
+"thunderbird/thunderbolt": {
+"status": "verified",
+"reason": null,
+"stars": 4841,
+"date": "2026-12-08"
 },
 "thunderboltsid/mcp-nutanix": {
 "status": "rejected",
@@ -68129,6 +69782,13 @@
 "stars": 325,
 "date": "2026-12-05"
 },
+"transcriptmagic/mcp-server": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-27"
+},
 "transformeroptimus/superagi": {
 "status": "rejected",
 "reason": "stale (last commit 2025-01-22)",
@@ -68240,6 +69900,13 @@
 "reason": null,
 "stars": 518,
 "date": "2026-12-04"
+},
+"trinity-cosmic-oracle/trinity-cosmic-oracle-js": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "trishud/vega-mcp-guide": {
 "status": "rejected",
@@ -69109,6 +70776,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-14"
 },
+"upstack-data/upstack-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "upstageai/korean-report-hwpx": {
 "status": "rejected",
 "reason": "below star floor (27)",
@@ -69439,6 +71113,13 @@
 "stars": 653,
 "date": "2026-12-04"
 },
+"valuecase/mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "valuecell-ai/clawx": {
 "status": "verified",
 "reason": null,
@@ -69648,6 +71329,13 @@
 "reason": "repo not found",
 "date": "2026-12-04"
 },
+"vempushq/sharepdf-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "ventuss-ovo/cc-costline": {
 "status": "rejected",
 "reason": "below star floor (28)",
@@ -69704,6 +71392,12 @@
 "reason": null,
 "stars": 8562,
 "date": "2026-12-04"
+},
+"vercel/workflow": {
+"status": "verified",
+"reason": null,
+"stars": 2559,
+"date": "2026-12-08"
 },
 "veridicaltech/spm-lite": {
 "status": "rejected",
@@ -69833,6 +71527,13 @@
 "reason": "repo not found",
 "date": "2026-12-04"
 },
+"vibecleared/claude-plugin": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
+},
 "vibefrontier/meterproof": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -69953,6 +71654,11 @@
 "stars": 1600,
 "date": "2026-12-04",
 "recheck": "2026-12-16"
+},
+"videresports/videre-plugin": {
+"status": "rejected",
+"reason": "repo not found",
+"date": "2026-12-08"
 },
 "viettranx/3dviz-pro-max": {
 "status": "rejected",
@@ -70264,6 +71970,13 @@
 "stars": 5465,
 "date": "2026-12-04"
 },
+"vithanco/vgraph-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
+},
 "viticci/macremote": {
 "status": "rejected",
 "reason": "no OSI license detected",
@@ -70539,6 +72252,13 @@
 "stars": 834,
 "date": "2026-12-04"
 },
+"vovanphuc/harmochrono": {
+"status": "rejected",
+"reason": "below star floor (114)",
+"stars": 114,
+"date": "2026-12-08",
+"recheck": "2026-12-20"
+},
 "voxellinc/forge-mcp": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -70565,6 +72285,13 @@
 "reason": "no OSI license detected",
 "stars": 2411,
 "date": "2026-12-04"
+},
+"vpsgrade/vps-prices": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "vpsscouter/vpnscouting-mcp": {
 "status": "rejected",
@@ -70621,6 +72348,13 @@
 "reason": null,
 "stars": 1130,
 "date": "2026-12-04"
+},
+"vtrivedy/skills": {
+"status": "rejected",
+"reason": "below star floor (111)",
+"stars": 111,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "vulnix0x4/a-better-antivirus": {
 "status": "verified",
@@ -70744,6 +72478,20 @@
 "date": "2026-12-04",
 "recheck": "2026-12-20"
 },
+"walidboulanouar/alignmentchart-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
+"walidboulanouar/marches-du-maroc-mcp": {
+"status": "rejected",
+"reason": "below star floor (2)",
+"stars": 2,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "walkinginw/caibaoct": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -70834,6 +72582,13 @@
 "reason": "not a tool (list/tutorial/course)",
 "stars": 1515,
 "date": "2026-12-04"
+},
+"wangyihang/githacker": {
+"status": "rejected",
+"reason": "stale (last commit 2026-09-09)",
+"stars": 1684,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "wangzan101/mika": {
 "status": "verified",
@@ -70990,6 +72745,13 @@
 "stars": 0,
 "date": "2026-12-07",
 "recheck": "2026-12-24"
+},
+"wave-rf/wavehouse": {
+"status": "rejected",
+"reason": "below star floor (41)",
+"stars": 41,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
 },
 "wavespeedai/mcp-server": {
 "status": "rejected",
@@ -71357,6 +73119,12 @@
 "date": "2026-12-04",
 "recheck": "2026-12-19"
 },
+"wenlan-app/wenlan": {
+"status": "verified",
+"reason": null,
+"stars": 502,
+"date": "2026-12-08"
+},
 "wenyiwu0111/rsigame": {
 "status": "rejected",
 "reason": "below star floor (182)",
@@ -71556,6 +73324,13 @@
 "reason": null,
 "stars": 5297,
 "date": "2026-12-04"
+},
+"whopio/whop-mcp-server": {
+"status": "rejected",
+"reason": "below star floor (5)",
+"stars": 5,
+"date": "2026-12-08",
+"recheck": "2026-12-17"
 },
 "whylabs/langkit": {
 "status": "rejected",
@@ -71798,6 +73573,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-15"
 },
+"wirecatlabs/beeline-cli": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
+},
 "wirecatlabs/bitrix24-cli": {
 "status": "rejected",
 "reason": "below star floor (1)",
@@ -71839,6 +73621,13 @@
 "stars": 1,
 "date": "2026-12-04",
 "recheck": "2026-12-21"
+},
+"wirecatlabs/linkedin-cli": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
 },
 "wirecatlabs/mail-cli": {
 "status": "rejected",
@@ -73093,6 +74882,13 @@
 "stars": 894,
 "date": "2026-12-04"
 },
+"yapengl490-cmd/order-policy-assistant": {
+"status": "rejected",
+"reason": "below star floor (113)",
+"stars": 113,
+"date": "2026-12-08",
+"recheck": "2026-12-26"
+},
 "yappologistic/cui": {
 "status": "verified",
 "reason": null,
@@ -73236,6 +75032,12 @@
 "stars": 29,
 "date": "2026-12-04",
 "recheck": "2026-12-15"
+},
+"ydj515/ui-pattern-atlas": {
+"status": "verified",
+"reason": null,
+"stars": 300,
+"date": "2026-12-08"
 },
 "yeachan-heo/oh-my-claudecode": {
 "status": "verified",
@@ -73600,6 +75402,13 @@
 "date": "2026-12-04",
 "recheck": "2026-12-15"
 },
+"yoorrard/hangeul-gosu": {
+"status": "rejected",
+"reason": "below star floor (107)",
+"stars": 107,
+"date": "2026-12-08",
+"recheck": "2026-12-19"
+},
 "yos88da/vibefix-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -73613,6 +75422,13 @@
 "stars": 269,
 "date": "2026-12-04",
 "recheck": "2026-12-12"
+},
+"youhai020616/freepost-agent": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
 },
 "youichi-uda/godot-mcp-pro": {
 "status": "rejected",
@@ -74217,6 +76033,13 @@
 "stars": 3007,
 "date": "2026-12-04"
 },
+"zcashswap/crypto-swap-no-kyc-mcp": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-28"
+},
 "zdeadex/gymmy-mcp": {
 "status": "rejected",
 "reason": "below star floor (0)",
@@ -74321,6 +76144,13 @@
 "stars": 5281,
 "date": "2026-12-07"
 },
+"zencodeinc/hydracept-public": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-24"
+},
 "zenguard-ai/fast-llm-security-guardrails": {
 "status": "rejected",
 "reason": "below star floor (154)",
@@ -74355,6 +76185,13 @@
 "date": "2026-12-07",
 "recheck": "2026-12-14"
 },
+"zeno-services/zeno-quickbooks-desktop": {
+"status": "rejected",
+"reason": "below star floor (1)",
+"stars": 1,
+"date": "2026-12-08",
+"recheck": "2026-12-18"
+},
 "zenorocha/alfred-workflows": {
 "status": "rejected",
 "reason": "not a tool (list/tutorial/course)",
@@ -74386,11 +76223,32 @@
 "stars": 1367,
 "date": "2026-12-04"
 },
+"zerackam/pogosh-developer-kit": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-22"
+},
 "zereight/gitlab-mcp": {
 "status": "verified",
 "reason": null,
 "stars": 2137,
 "date": "2026-12-04"
+},
+"zernio-dev/is-bleeding-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-25"
+},
+"zernio-dev/zernio-python": {
+"status": "rejected",
+"reason": "below star floor (12)",
+"stars": 12,
+"date": "2026-12-08",
+"recheck": "2026-12-21"
 },
 "zernonia/ai-game-dev-vault": {
 "status": "rejected",
@@ -74863,6 +76721,13 @@
 "stars": 55,
 "date": "2026-12-04",
 "recheck": "2026-12-24"
+},
+"zoharvan12/kolbo-mcp": {
+"status": "rejected",
+"reason": "below star floor (0)",
+"stars": 0,
+"date": "2026-12-08",
+"recheck": "2026-12-16"
 },
 "zopdev/mcp": {
 "status": "rejected",
