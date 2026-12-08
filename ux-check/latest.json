@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "issues",
-  "pagesCrawled": 222,
+  "pagesCrawled": 223,
   "issues": [
     {
       "severity": "medium",
@@ -14,7 +14,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-argon",
+      "url": "https://agenttoolbox.pages.dev/models/gemini-4-carbon",
       "viewport": "phone",
       "detail": "Tap target 83×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -22,7 +22,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-3.8-flash",
+      "url": "https://agenttoolbox.pages.dev/models/claude-fable-5-1",
       "viewport": "phone",
       "detail": "Tap target 83×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -30,7 +30,15 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/claude-opus-5-5-vs-gpt-6-astra",
+      "url": "https://agenttoolbox.pages.dev/models/deepseek-v4.1-flash",
+      "viewport": "phone",
+      "detail": "Tap target 83×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-argon-vs-gpt-6.1-terra",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -38,7 +46,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/mcp",
+      "url": "https://agenttoolbox.pages.dev/best/web-data",
       "viewport": "phone",
       "detail": "Tap target 46×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -46,7 +54,15 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/coding-agents",
+      "url": "https://agenttoolbox.pages.dev/best/voice-ai",
+      "viewport": "phone",
+      "detail": "Tap target 46×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/best/git-and-code-review",
       "viewport": "phone",
       "detail": "Tap target 46×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -136,7 +152,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 97,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -148,7 +164,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 97,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -160,7 +176,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -172,7 +188,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -182,13 +198,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/caching-mcp-tool-lists-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/open-weight-model-licenses-for-agents",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/caching-mcp-tool-lists-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/open-weight-model-licenses-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -196,7 +212,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 635,
-  "generatedAt": "2026-12-07T23:57:52.484Z",
-  "durationMs": 751933
+  "linksChecked": 637,
+  "generatedAt": "2026-12-08T22:04:51.501Z",
+  "durationMs": 653432
 }
