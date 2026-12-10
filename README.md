@@ -68,3 +68,6 @@ Writes:
 The job commits the report even when issues are found. It fails only if the script crashes, `npm audit` reports high/critical, or the report cannot be pushed. Findings go under **UX check:** in `/workspace/shared/daily/YYYY-MM-DD/carl.md`.
 
 Run now: `gh workflow run ux-check-daily.yml -R johngee518/agenttoolbox-monitor`
+
+## Fallback when a scheduled check is late (ensure_fresh.py)
+GitHub's schedule trigger can run hours late or skip a day. The 4 AM routine runs `python3 scripts/ensure_fresh.py` (add `--check-only` to just report). For freshness-daily, ux-check-daily, tool-scan-daily and seo-daily it looks for a successful run created since 3 AM America/Chicago; if there is none it starts the workflow with workflow_dispatch and waits (default 15 min, `--wait-min N`). `--only a.yml,b.yml` limits it. Exit 1 means a check is still missing. Free: gh CLI only.
