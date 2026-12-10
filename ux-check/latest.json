@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "issues",
   "pagesCrawled": 223,
   "issues": [
@@ -14,31 +14,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/gemini-4-carbon",
-      "viewport": "phone",
-      "detail": "Tap target 83×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/claude-fable-5-1",
-      "viewport": "phone",
-      "detail": "Tap target 83×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/models/deepseek-v4.1-flash",
-      "viewport": "phone",
-      "detail": "Tap target 83×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-argon-vs-gpt-6.1-terra",
+      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.1-sol-vs-gemini-4-hydrogen",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -46,25 +22,9 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/web-data",
+      "url": "https://agenttoolbox.pages.dev/compare/claude-haiku-5-5-vs-grok-4.7",
       "viewport": "phone",
-      "detail": "Tap target 46×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/voice-ai",
-      "viewport": "phone",
-      "detail": "Tap target 46×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/best/git-and-code-review",
-      "viewport": "phone",
-      "detail": "Tap target 46×24 CSS px (min 24)",
+      "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
     },
     {
@@ -152,7 +112,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 97,
       "a11y": 100
     },
     {
@@ -164,7 +124,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 97,
       "a11y": 100
     },
     {
@@ -176,7 +136,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -188,7 +148,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -200,7 +160,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/open-weight-model-licenses-for-agents",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -213,6 +173,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 637,
-  "generatedAt": "2026-12-08T22:04:51.501Z",
-  "durationMs": 653432
+  "generatedAt": "2026-12-10T01:00:03.693Z",
+  "durationMs": 727215
 }
