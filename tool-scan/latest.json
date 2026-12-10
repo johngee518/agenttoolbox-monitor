@@ -1,266 +1,266 @@
 {
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T21:53:40Z",
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T00:48:50Z",
  "status": "ok",
  "newCandidates": [
   {
-   "name": "Babylon.js",
-   "repo": "BabylonJS/Babylon.js",
-   "category": "Framework",
-   "stars": 26612,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV npm:@babylonjs/flow-graph-mcp-server@9.39.0: no open advisories; manifests: package-lock.json, package.json, packages/dev/addons/package.json, packages/dev/buildTools/package.json"
-  },
-  {
-   "name": "thunderbolt",
-   "repo": "thunderbird/thunderbolt",
+   "name": "AI-fundamentals",
+   "repo": "ForceInjection/AI-fundamentals",
    "category": "Other agent tool",
-   "stars": 4841,
-   "lastCommit": "2026-12-08",
-   "license": "MPL-2.0",
-   "description": "AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: admin/package.json, backend/bun.lock, backend/package.json, bun.lock"
-  },
-  {
-   "name": "OpenIntelligentUI",
-   "repo": "CopilotKit/OpenIntelligentUI",
-   "category": "Framework",
-   "stars": 4364,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "Open-Source Generative UI Framework",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/agent/pyproject.toml, apps/agent/uv.lock, apps/app/package.json, apps/mcp/package.json"
-  },
-  {
-   "name": "ai",
-   "repo": "TanStack/ai",
-   "category": "Framework",
-   "stars": 3418,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "\ud83e\udd16 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: codemods/package.json, evals/harbor/package.json, examples/ag-ui/package.json, examples/harness-cli/package.json"
-  },
-  {
-   "name": "git-auto-commit-action",
-   "repo": "stefanzweifel/git-auto-commit-action",
-   "category": "Git & PR review",
-   "stars": 2589,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.",
-   "safety": "GHSA: 1 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: package-lock.json, package.json"
-  },
-  {
-   "name": "workflow",
-   "repo": "vercel/workflow",
-   "category": "Evals & observability",
-   "stars": 2559,
-   "lastCommit": "2026-12-08",
+   "stars": 3723,
+   "lastCommit": "2026-12-09",
    "license": "Apache-2.0",
-   "description": "Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript",
-   "safety": "GHSA: 2 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: Cargo.lock, Cargo.toml, docs/package.json, package.json"
+   "description": "AI \u57fa\u7840\u77e5\u8bc6 - GPU \u67b6\u6784\u3001CUDA \u7f16\u7a0b\u3001\u5927\u6a21\u578b\u57fa\u7840\u53caAI Agent \u76f8\u5173\u77e5\u8bc6\u3002",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: 03_ai_cluster_ops/03_nccl/requirements.txt, 07_rag_and_tools/synergized_llms_kgs/demo/requirements.txt, 08_agentic_system/agent_design/coref-dialogue-system/pyproject.toml, 08_agentic_system/agent_skills/pdf_translator/requirements.txt"
   },
   {
-   "name": "github-rank",
-   "repo": "jaywcjlove/github-rank",
-   "category": "Git & PR review",
-   "stars": 2325,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "\ud83d\udd77\ufe0fGithub China/Global User Ranking, Global Warehouse Star Ranking (Github Action is automatically updated daily).",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV npm:@wcj/github-rank@26.12.8: no open advisories; manifests: package.json"
-  },
-  {
-   "name": "neuron-ai",
-   "repo": "neuron-core/neuron-ai",
-   "category": "Memory",
-   "stars": 2196,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications. Connect components (LLMs, Tools, vector DBs, memory) to agents that interact with your data and UI.",
-   "safety": "GHSA: 3 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: package-lock.json, package.json, packages/streaming/package.json, tests/Integration/Frontend/package.json"
-  },
-  {
-   "name": "muse4ai",
-   "repo": "andrew-babo/muse4ai",
-   "category": "Memory",
-   "stars": 1926,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "Muse4AI \u2014 open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Loca",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: desktop/bun.lock, desktop/package-lock.json, desktop/package.json"
-  },
-  {
-   "name": "RPent",
-   "repo": "RLinf/RPent",
-   "category": "Other agent tool",
-   "stars": 1866,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "RPent: Agentic Infrastructure for the Physical World",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV pypi:rpent@None: no open advisories; manifests: docs/requirements.txt, pyproject.toml, robots/dual_franka/calibration/requirements.txt"
-  },
-  {
-   "name": "AutoSci",
-   "repo": "PKU-DAIR/AutoSci",
-   "category": "Other agent tool",
-   "stars": 1744,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "AutoSci: Your Personal Research Agent \u2014 an AI partner that remembers all of your research. (https://autosci.pkudair.site | arXiv:2605.31468)",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: mcp-servers/llm-review/requirements.txt, requirements.txt"
-  },
-  {
-   "name": "omnibox",
-   "repo": "import-ai/omnibox",
-   "category": "Other agent tool",
-   "stars": 1579,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "OmniBox \u2014 Open-Source AI Knowledge Base. Collect web pages, videos, PDFs, and notes in one place. Summarize, chat with citations, and self-host via Docker.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: none found"
-  },
-  {
-   "name": "add-and-commit",
-   "repo": "EndBug/add-and-commit",
-   "category": "Git & PR review",
-   "stars": 1291,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": ":octocat: Automatically commit changes made in your workflow run directly to your repo",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: lib/package.json, package-lock.json, package.json"
-  },
-  {
-   "name": "beutl",
-   "repo": "b-editor/beutl",
-   "category": "MCP server",
-   "stars": 1253,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: src/Beutl.Agents.NodeBridge/package.json, src/Beutl.Agents.NodeBridge/pnpm-lock.yaml"
-  },
-  {
-   "name": "mcp-scanner",
-   "repo": "cisco-ai-defense/mcp-scanner",
-   "category": "MCP server",
-   "stars": 1139,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "Scan MCP servers for potential threats & security findings.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV pypi:cisco-ai-mcp-scanner@4.8.8: no open advisories; manifests: pyproject.toml, uv.lock"
-  },
-  {
-   "name": "rowel",
-   "repo": "fwdai/rowel",
-   "category": "Other agent tool",
-   "stars": 1068,
-   "lastCommit": "2026-12-08",
-   "license": "GPL-3.0",
-   "description": "An on-device encrypted vault for your sensitive data: a local-first secrets and password manager that AI agents can use without seeing your keys.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV npm:rowel@1.8.0: no open advisories; manifests: bun.lock, extension/package-lock.json, extension/package.json, package.json"
-  },
-  {
-   "name": "dockerlings",
-   "repo": "furkan/dockerlings",
-   "category": "Browser & computer use",
-   "stars": 1045,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "learn docker in your agent (or terminal or browser), with bite sized exercises",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: exercises/core-05/requirements.txt, exercises/core-06/requirements.txt, exercises/core-11/requirements.txt, exercises/core-13/app/requirements.txt"
-  },
-  {
-   "name": "Cyrene-Agent",
-   "repo": "Playa-Cyrene/Cyrene-Agent",
-   "category": "Memory",
-   "stars": 830,
-   "lastCommit": "2026-12-08",
-   "license": "MIT",
-   "description": "\u4e00\u6b3e\u5f00\u6e90\u3001\u57fa\u4e8e\u6614\u6d9f\u5f00\u53d1\u7684\u684c\u9762 AI \u667a\u80fd\u4f53/An open-source desktop AI agent based on Cyrene.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV npm:cyrene-agent@1.2.1: no open advisories; manifests: native/cyrene-screenshot/Cargo.lock, native/cyrene-screenshot/Cargo.toml, package.json, packages/plugin-sdk/package.json"
-  },
-  {
-   "name": "multi-agent-account-manager",
-   "repo": "ldjx7/multi-agent-account-manager",
-   "category": "Framework",
-   "stars": 708,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: package-lock.json, package.json, src-tauri/Cargo.lock, src-tauri/Cargo.toml"
-  },
-  {
-   "name": "kept",
-   "repo": "keptinventory/kept",
-   "category": "MCP server",
-   "stars": 692,
+   "name": "doop",
+   "repo": "doop-design/doop",
+   "category": "Coding agent",
+   "stars": 2660,
    "lastCommit": "2026-12-08",
    "license": "AGPL-3.0",
-   "description": "Self-hosted, open-source inventory of everything you own and where it is. AI assistant and MCP server built in.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/docs/package.json, apps/server/package.json, apps/web/package.json, package.json"
+   "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: bun.lock, cli/package.json, desktop/bun.lock, desktop/package.json"
   },
   {
-   "name": "ProxmoxMCP-Plus",
-   "repo": "im-xiangda-li/ProxmoxMCP-Plus",
-   "category": "MCP server",
-   "stars": 686,
-   "lastCommit": "2026-12-08",
+   "name": "memorax-code",
+   "repo": "memorax-ai/memorax-code",
+   "category": "Memory",
+   "stars": 2300,
+   "lastCommit": "2026-12-10",
    "license": "MIT",
-   "description": "Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV pypi:proxmox-mcp-plus@0.7.7: no open advisories; manifests: pyproject.toml, requirements.txt"
+   "description": "A memory plugin for AI coding that turns engineering experience, repository knowledge, and your way of working into memory that remains useful in future tasks.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: packages/npm/memorax-code/package.json, packages/ts/memorax-code-antigravity-adapter/package.json, packages/ts/memorax-code-backend/package-lock.json, packages/ts/memorax-code-backend/package.json"
   },
   {
-   "name": "open-bsp-api",
-   "repo": "matiasbattocchia/open-bsp-api",
-   "category": "MCP server",
-   "stars": 683,
-   "lastCommit": "2026-12-08",
-   "license": "Unlicense",
-   "description": "Open-source WhatsApp + Instagram + TikTok Business platform",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: cli/package.json"
-  },
-  {
-   "name": "anneal",
-   "repo": "google/anneal",
-   "category": "Other agent tool",
-   "stars": 646,
-   "lastCommit": "2026-12-08",
-   "license": "Apache-2.0",
-   "description": "Formal verification for Rust programs in Lean 4",
-   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: Cargo.lock, Cargo.toml, crates/exocrate/Cargo.lock, crates/exocrate/Cargo.toml"
-  },
-  {
-   "name": "dario",
-   "repo": "askalf/dario",
+   "name": "minutes",
+   "repo": "silverstein/minutes",
    "category": "Coding agent",
-   "stars": 599,
-   "lastCommit": "2026-12-08",
+   "stars": 1642,
+   "lastCommit": "2026-12-09",
    "license": "MIT",
-   "description": "One local endpoint that routes Claude Code, Cursor, Cline, Aider, Codex CLI and the SDKs through the Claude and ChatGPT plans you already pay for: seats first, then the fallback chain you configure, a",
-   "safety": "GHSA: 1 published, 0 unpatched high/critical; OSV npm:@askalf/dario@6.28.0: no open advisories; manifests: .clusterfuzzlite/package-lock.json, .clusterfuzzlite/package.json, package-lock.json, package.json"
+   "description": "Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: .opencode/package-lock.json, .opencode/package.json, Cargo.lock, Cargo.toml"
   },
   {
-   "name": "skills",
-   "repo": "heygen-com/skills",
-   "category": "Other agent tool",
-   "stars": 592,
+   "name": "jupyterlab-git",
+   "repo": "jupyterlab/jupyterlab-git",
+   "category": "Git & PR review",
+   "stars": 1612,
+   "lastCommit": "2026-12-09",
+   "license": "BSD-3-Clause",
+   "description": "A Git extension for JupyterLab",
+   "safety": "GHSA: 3 published, 0 unpatched high/critical; OSV npm:@jupyterlab/git@0.55.0: no open advisories; manifests: package.json, packages/core/package.json, packages/core/pyproject.toml, packages/jupyterlab/package.json"
+  },
+  {
+   "name": "trawl",
+   "repo": "germondai/trawl",
+   "category": "Browser & computer use",
+   "stars": 1287,
+   "lastCommit": "2026-12-08",
+   "license": "AGPL-3.0",
+   "description": "Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.",
+   "safety": "GHSA: 3 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/api/package.json, apps/desktop/package.json, apps/desktop/src-tauri/Cargo.lock, apps/desktop/src-tauri/Cargo.toml"
+  },
+  {
+   "name": "chat-js",
+   "repo": "FranciscoMoretti/chat-js",
+   "category": "MCP server",
+   "stars": 1207,
+   "lastCommit": "2026-12-09",
+   "license": "Apache-2.0",
+   "description": "The building blocks for your AI app",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: .github/actions/setup-chat-playwright/bun.lock, .github/actions/setup-chat-playwright/package.json, apps/board/package.json, apps/chat/package.json"
+  },
+  {
+   "name": "docx-editor",
+   "repo": "superdoc/docx-editor",
+   "category": "Framework",
+   "stars": 1173,
+   "lastCommit": "2026-12-04",
+   "license": "AGPL-3.0",
+   "description": "SuperDoc - DOCX Editor and Agent SDK for reviewing, filling, and editing documents. Fully customizable.",
+   "safety": "GHSA: 4 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/docs/collaboration-server/package.json, apps/docs/package.json, apps/vscode-ext/package.json, demos/superdoc-collaboration-v2/package.json"
+  },
+  {
+   "name": "CNEquity",
+   "repo": "rootSunc/CNEquity",
+   "category": "MCP server",
+   "stars": 1164,
+   "lastCommit": "2026-12-09",
+   "license": "Apache-2.0",
+   "description": "\u5f00\u6e90\u4e2d\u56fd\u80a1\u5e02\uff08A\u80a1\uff09\u672c\u5730\u6570\u636e\u6e56\uff1a\u6caa\u6df1\u80a1\u7968\u884c\u60c5\u3001A\u80a1\u80a1\u7968\u6570\u636e\u4e0e\u91d1\u878d\u6570\u636e\uff0c\u9762\u5411\u91cf\u5316\u7814\u7a76\u3001\u91cf\u5316\u4ea4\u6613\u4e0e\u56de\u6d4b\uff0c\u542b\u8d22\u52a1\u6570\u636e\u3001\u671f\u8d27\u6570\u636e\u3001\u8d44\u91d1\u6d41\u5411\u3001\u516c\u544a\u3001\u6307\u6570\u884c\u4e1a\u4e0e\u5b8f\u89c2\u300286\u4e2a\u65e5\u66f4\u6570\u636e\u96c6\uff0c\u590d\u6743\u4e0e\u5386\u53f2\u6210\u5206\u5185\u7f6e\uff0c\u884c\u7ea7\u6eaf\u6e90\u3001PIT\uff0cMCP\u539f\u751f\u3002\u514d\u6ce8\u518c\u3001\u514d Token\uff0c\u81ea\u6258\u7ba1\u3002Open-source China stock market data lake for quant research, backtesting ",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV pypi:cnequity@0.28.0: no open advisories; manifests: docs/requirements.txt, frontend/package-lock.json, frontend/package.json, pyproject.toml"
+  },
+  {
+   "name": "mainplane",
+   "repo": "mainplane-ai/mainplane",
+   "category": "Browser & computer use",
+   "stars": 1039,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: go.mod, install/npm/package.json, install/pypi/pyproject.toml"
+  },
+  {
+   "name": "724-office",
+   "repo": "wangziqi06/724-office",
+   "category": "Memory",
+   "stars": 1020,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "7/24 Office \u2014 Self-evolving AI Agent system. 36 tools, 10,000 lines pure Python, modular architecture, MCP plugins, three-layer memory, nudge system, AI mirror, 24/7 production.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: xiaowang-v2/package.json"
+  },
+  {
+   "name": "pier",
+   "repo": "runloom/pier",
+   "category": "Git & PR review",
+   "stars": 927,
+   "lastCommit": "2026-12-09",
+   "license": "AGPL-3.0",
+   "description": "\u51e0\u4e2a AI \u7ec8\u7aef\u5f00\u7740\uff0c\u8c01\u5728\u7b49\u4f60\u4e00\u773c\u80fd\u770b\u89c1\u3002Claude Code\u3001Codex \u8fd8\u5728\u539f\u6765\u7684\u7ec8\u7aef\u91cc\uff0c\u65c1\u8fb9\u5c31\u80fd\u6539\u6587\u4ef6\u3001\u770b Git\u3002macOS \u672c\u5730\u5de5\u4f5c\u53f0\u3002",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/mobile-web/package.json, apps/relay/package.json, native/package.json, native/pnpm-lock.yaml"
+  },
+  {
+   "name": "digital-oracle",
+   "repo": "komako-workshop/digital-oracle",
+   "category": "Coding agent",
+   "stars": 922,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "Don't read news. Read market prices. Open-source AI agent skill that queries 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot, SEC ",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV pypi:digital-oracle@None: no open advisories; manifests: pyproject.toml"
+  },
+  {
+   "name": "glean",
+   "repo": "LeslieLeung/glean",
+   "category": "MCP server",
+   "stars": 885,
+   "lastCommit": "2026-12-09",
+   "license": "AGPL-3.0",
+   "description": "A self-hosted RSS reader and personal knowledge management tool.",
+   "safety": "GHSA: 6 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: backend/apps/api/pyproject.toml, backend/apps/worker/pyproject.toml, backend/packages/core/pyproject.toml, backend/packages/database/pyproject.toml"
+  },
+  {
+   "name": "yahoo-finance2",
+   "repo": "gadicc/yahoo-finance2",
+   "category": "MCP server",
+   "stars": 819,
    "lastCommit": "2026-12-08",
    "license": "MIT",
-   "description": "HeyGen AI agent skills \u2014 avatar creation and video production via the v3 Video Agent pipeline",
+   "description": "Unofficial API for Yahoo Finance with CLI, MCP and Agent Skill",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: tests/cloudflare/package-lock.json, tests/cloudflare/package.json"
+  },
+  {
+   "name": "agterm",
+   "repo": "umputun/agterm",
+   "category": "Other agent tool",
+   "stars": 803,
+   "lastCommit": "2026-12-10",
+   "license": "MIT",
+   "description": "A genuinely good terminal",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: push-relay/package-lock.json, push-relay/package.json"
+  },
+  {
+   "name": "swarmvault",
+   "repo": "swarmclawai/swarmvault",
+   "category": "Memory",
+   "stars": 741,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alternative for personal knowledge management",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: package.json, packages/cli/package.json, packages/engine/package.json, packages/obsidian-plugin/package.json"
+  },
+  {
+   "name": "pilotfish",
+   "repo": "Nanako0129/pilotfish",
+   "category": "Coding agent",
+   "stars": 722,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "Multi-model orchestration layer for Claude Code \u2014 the frontier model plans, cheaper models execute, verification guards quality. One-prompt install.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: benchmarks/baton-dispatch-effect/large-fixture/package.json, benchmarks/dispatch-brake/fixture/package.json, benchmarks/verifier-boundary/fixture/package.json"
+  },
+  {
+   "name": "maggy",
+   "repo": "alinaqi/maggy",
+   "category": "Coding agent",
+   "stars": 712,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "What started as an opinionated Claude Code setup kit is now an autonomous AI engineering command center",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: maggy/pyproject.toml, scripts/icpg/pyproject.toml, scripts/mnemos/pyproject.toml, scripts/polyphony/pyproject.toml"
+  },
+  {
+   "name": "tastecode",
+   "repo": "Leonxlnx/tastecode",
+   "category": "Coding agent",
+   "stars": 702,
+   "lastCommit": "2026-12-10",
+   "license": "Apache-2.0",
+   "description": "One desktop app for your coding agents, made for creative work. Early beta, Windows and macOS.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: apps/desktop/package.json, apps/mobile/package-lock.json, apps/mobile/package.json, apps/server/package.json"
+  },
+  {
+   "name": "git-plugin",
+   "repo": "jenkinsci/git-plugin",
+   "category": "Git & PR review",
+   "stars": 699,
+   "lastCommit": "2026-12-03",
+   "license": "MIT",
+   "description": "Git repository access for Jenkins jobs",
    "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: none found"
+  },
+  {
+   "name": "telltaledns",
+   "repo": "paimonsoror/telltaledns",
+   "category": "MCP server",
+   "stars": 669,
+   "lastCommit": "2026-12-09",
+   "license": "Apache-2.0",
+   "description": "A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: Cargo.lock, Cargo.toml, crates/telltale-api/Cargo.toml, crates/telltale-cache/Cargo.toml"
+  },
+  {
+   "name": "dsh-plugin-subscriptions",
+   "repo": "V1ki/dsh-plugin-subscriptions",
+   "category": "Coding agent",
+   "stars": 668,
+   "lastCommit": "2026-12-10",
+   "license": "MIT",
+   "description": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers \u2014 OAuth login in the web UI, no API keys",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV npm:dsh-plugin-subscriptions@0.10.0: no open advisories; manifests: package.json, pnpm-lock.yaml"
+  },
+  {
+   "name": "agent-me",
+   "repo": "jzjzzzzzzz/agent-me",
+   "category": "Memory",
+   "stars": 635,
+   "lastCommit": "2026-12-09",
+   "license": "MIT",
+   "description": "Distill your knowledge, memories, and decisions into an open-source, inspectable AI Agent Twin.",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: backend/pyproject.toml, backend/uv.lock, frontend/package-lock.json, frontend/package.json"
+  },
+  {
+   "name": "floe-agent",
+   "repo": "JiangNanGenius/floe-agent",
+   "category": "Git & PR review",
+   "stars": 623,
+   "lastCommit": "2026-12-09",
+   "license": "MPL-2.0",
+   "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported ",
+   "safety": "GHSA: 0 published, 0 unpatched high/critical; OSV: no npm/PyPI package found, not checked; manifests: FloeAgent/ThirdParty/CADEngine/Cargo.lock, FloeAgent/ThirdParty/CADEngine/Cargo.toml, FloeAgent/ThirdParty/DocumentConversion/package-lock.json, FloeAgent/ThirdParty/DocumentConversion/package.json"
   }
  ],
  "checked": {
-  "candidatesGathered": 6725,
-  "afterExclusions": 293,
-  "evaluated": 61,
+  "candidatesGathered": 6925,
+  "afterExclusions": 560,
+  "evaluated": 60,
   "newVerified": 52,
-  "newRejected": 9,
+  "newRejected": 8,
   "listedInNewCandidates": 25,
-  "seconds": 389
+  "seconds": 315
  }
 }
