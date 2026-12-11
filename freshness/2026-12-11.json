@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-12-11",
+  "fetchedAt": "2026-12-11T10:46:02Z",
+  "source": "https://agenttoolbox.net/freshness.json",
+  "timezone": "America/Chicago",
+  "status": "ok",
+  "stale": [],
+  "datasets": [
+    {
+      "id": "models",
+      "label": "AI model list prices and public scores",
+      "lastChecked": "2026-12-11",
+      "ageDays": 0,
+      "windowDays": 3,
+      "stale": false,
+      "pages": [
+        "/models",
+        "/models/*",
+        "/compare",
+        "/compare/*",
+        "/models/best-for-agents",
+        "/tools/tokens",
+        "/tools/run-cost"
+      ],
+      "source": "Official provider pricing pages (per model priceSource) plus Artificial Analysis Intelligence Index and LMArena Text scores, copied by hand. Scheduled price changes use priceChange and America/Los_Angeles dates.",
+      "routine": "models-daily"
+    },
+    {
+      "id": "openrouter-week",
+      "label": "OpenRouter used-this-week ranks",
+      "lastChecked": "2026-12-11",
+      "ageDays": 0,
+      "windowDays": 3,
+      "stale": false,
+      "pages": [
+        "/models",
+        "/models/*"
+      ],
+      "source": "Public CC BY 4.0 export at https://openrouter.ai/api/v1/datasets/exports/rankings-daily/ (no login). Attributed as OpenRouter traffic, not our ranking.",
+      "routine": "openrouter-week"
+    },
+    {
+      "id": "directory-evidence",
+      "label": "Directory Tools, Health, and Last seen",
+      "lastChecked": "2026-12-10",
+      "ageDays": 1,
+      "windowDays": 7,
+      "stale": false,
+      "pages": [
+        "/directory",
+        "/best",
+        "/best/*"
+      ],
+      "source": "Live, free, read-only MCP inspector probes of listed public remotes (tools/list only). No credentials. Listings without a public remote, or remotes that do not answer, stay unknown with a checked date.",
+      "routine": "directory-probe"
+    },
+    {
+      "id": "directory-listings",
+      "label": "Directory catalog (names, URLs, descriptions)",
+      "lastChecked": "2026-12-10",
+      "ageDays": 1,
+      "windowDays": 30,
+      "stale": false,
+      "pages": [
+        "/directory",
+        "/best",
+        "/best/*"
+      ],
+      "source": "Hand-curated entries plus reviewed community submissions in data/directory.json.",
+      "routine": "community-review"
+    },
+    {
+      "id": "mcp-registry",
+      "label": "Official MCP Registry snapshot",
+      "lastChecked": "2026-12-01",
+      "ageDays": 10,
+      "windowDays": 14,
+      "stale": false,
+      "pages": [
+        "/directory/registry"
+      ],
+      "source": "https://registry.modelcontextprotocol.io/v0/servers (public, read-only). This is a dated registry snapshot, not a health probe.",
+      "routine": "registry-ingest"
+    },
+    {
+      "id": "loop-blog",
+      "label": "The Loop blog posts",
+      "lastChecked": "2026-12-10",
+      "ageDays": 1,
+      "windowDays": 3,
+      "stale": false,
+      "pages": [
+        "/blog",
+        "/blog/*",
+        "/blog/rss.xml"
+      ],
+      "source": "Original posts in content/blog, published by the daily Loop routine.",
+      "routine": "loop-daily"
+    },
+    {
+      "id": "games",
+      "label": "Community games gallery",
+      "lastChecked": "2026-12-01",
+      "ageDays": 10,
+      "windowDays": 14,
+      "stale": false,
+      "pages": [
+        "/games"
+      ],
+      "source": "Reviewed community submissions in data/games.json. The list is empty until a game is approved. Listed URLs are also rechecked by the public safety monitor.",
+      "routine": "community-review"
+    },
+    {
+      "id": "featured-slots",
+      "label": "Featured listing prices and caps",
+      "lastChecked": "2026-10-17",
+      "ageDays": 55,
+      "windowDays": 90,
+      "stale": false,
+      "pages": [
+        "/directory",
+        "/directory/submit"
+      ],
+      "source": "data/featured-slots.json, kept in sync with Stripe products when a slot or price changes."
+    },
+    {
+      "id": "stripe-products",
+      "label": "Stripe product and price ids",
+      "lastChecked": "2026-10-16",
+      "ageDays": 56,
+      "windowDays": 90,
+      "stale": false,
+      "pages": [
+        "/pricing"
+      ],
+      "source": "data/stripe-products.json, updated when a product or price is created or retired. Not a live Stripe balance."
+    },
+    {
+      "id": "tools-catalog",
+      "label": "On-site tool list",
+      "lastChecked": "2026-12-01",
+      "ageDays": 10,
+      "windowDays": 90,
+      "stale": false,
+      "pages": [
+        "/tools",
+        "/tools/*"
+      ],
+      "source": "The TOOLS list in lib.js. Reviewed when a tool is added or removed."
+    }
+  ],
+  "howToRead": {
+    "raw": "https://raw.githubusercontent.com/johngee518/agenttoolbox-monitor/main/freshness/latest.json",
+    "gh": "gh api repos/johngee518/agenttoolbox-monitor/contents/freshness/latest.json --jq .content | base64 -d",
+    "dailyFile": "Put any stale[] reasons at the TOP of /workspace/shared/daily/YYYY-MM-DD/carl.md, then the usual Shipped / Blockers / Needs John lines."
+  }
+}
