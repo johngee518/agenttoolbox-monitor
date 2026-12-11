@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "issues",
   "pagesCrawled": 111,
   "issues": [
@@ -118,15 +118,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
-      "viewport": "phone",
-      "detail": "Tap target 58×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.1-terra-vs-claude-fable-5-1",
+      "url": "https://agenttoolbox.pages.dev/compare/claude-haiku-5-5-vs-grok-4.7",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -144,7 +136,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 96,
       "a11y": 100
     },
     {
@@ -156,7 +148,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -168,7 +160,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -180,7 +172,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -192,7 +184,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/voice-agent-costs-per-call",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -205,6 +197,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 332,
-  "generatedAt": "2026-12-11T03:22:48.584Z",
-  "durationMs": 384172
+  "generatedAt": "2026-12-11T10:53:54.259Z",
+  "durationMs": 410424
 }
