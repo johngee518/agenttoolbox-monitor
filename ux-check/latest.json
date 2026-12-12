@@ -1,12 +1,20 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "status": "issues",
   "pagesCrawled": 112,
   "issues": [
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.1-terra-vs-claude-fable-5-1",
+      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
+      "viewport": "phone",
+      "detail": "Tap target 58×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/compare/claude-opus-5-5-vs-gpt-6.2-sol",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -24,7 +32,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -36,7 +44,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -72,7 +80,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/todo-and-plan-tools-for-agents",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -85,6 +93,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 334,
-  "generatedAt": "2026-12-12T03:19:43.657Z",
-  "durationMs": 364648
+  "generatedAt": "2026-12-12T10:54:38.187Z",
+  "durationMs": 377891
 }
