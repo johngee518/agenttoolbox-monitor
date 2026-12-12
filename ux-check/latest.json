@@ -1,124 +1,12 @@
 {
   "date": "2026-12-11",
   "status": "issues",
-  "pagesCrawled": 111,
+  "pagesCrawled": 112,
   "issues": [
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/developers",
-      "viewport": "phone",
-      "detail": "Tap target 123×17 CSS px (min 24)",
-      "selector": "div.wrap > div.fadeup.d3:nth-of-type(2) > ul > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/developers",
-      "viewport": "phone",
-      "detail": "Tap target 60×17 CSS px (min 24)",
-      "selector": "div.wrap > div.fadeup.d3:nth-of-type(2) > ul > li:nth-of-type(4) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/tokens",
-      "viewport": "phone",
-      "detail": "Tap target 179×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/schema",
-      "viewport": "phone",
-      "detail": "Tap target 213×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/schema",
-      "viewport": "phone",
-      "detail": "Tap target 207×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/mcp",
-      "viewport": "phone",
-      "detail": "Tap target 135×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/mcp",
-      "viewport": "phone",
-      "detail": "Tap target 91×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(3) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/mcp",
-      "viewport": "phone",
-      "detail": "Tap target 122×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(5) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/cron",
-      "viewport": "phone",
-      "detail": "Tap target 166×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/regex",
-      "viewport": "phone",
-      "detail": "Tap target 100×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/regex",
-      "viewport": "phone",
-      "detail": "Tap target 219×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
-      "viewport": "phone",
-      "detail": "Tap target 170×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
-      "viewport": "phone",
-      "detail": "Tap target 183×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/tools/tdqs",
-      "viewport": "phone",
-      "detail": "Tap target 202×17 CSS px (min 24)",
-      "selector": "div.wrap > section.tguide:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(2) > a"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/claude-haiku-5-5-vs-grok-4.7",
+      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.1-terra-vs-claude-fable-5-1",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -136,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 96,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -148,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -160,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -172,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -182,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/voice-agent-costs-per-call",
+      "url": "https://agenttoolbox.pages.dev/blog/todo-and-plan-tools-for-agents",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/voice-agent-costs-per-call",
+      "url": "https://agenttoolbox.pages.dev/blog/todo-and-plan-tools-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -196,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 332,
-  "generatedAt": "2026-12-11T10:53:54.259Z",
-  "durationMs": 410424
+  "linksChecked": 334,
+  "generatedAt": "2026-12-12T03:19:43.657Z",
+  "durationMs": 364648
 }
