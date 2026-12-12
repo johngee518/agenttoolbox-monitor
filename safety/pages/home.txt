@@ -16,7 +16,15 @@ Open MCP Server Config Generator MCP Server Config Generator // claude_desktop_c
 Explain cron schedules for agent jobs and preview next runs.
 Open Cron Expression Explainer Cron Expression Explainer */# #-# * * #-# ✓ Every # min, #:#–#:#, Mon–Fri Next runs Mon #:# · #:# · #:# ⚠ Server TZ is UTC, not local Parse model output reliably.
 Test regexes that extract structured data from LLM output.
-Open Regex Tester for Agent Outputs Regex Tester for Agent Outputs /"amount":\s*(\d+\.\d # )/g ✓ # matches $# = # $# = # $# = # ✕ line #: "amount": "#" (string) Need help? Click me × What it is Free browser tools and a hand-curated directory for building AI agents, also available to agents over a REST API and an MCP server.
+Open Regex Tester for Agent Outputs Regex Tester for Agent Outputs /"amount":\s*(\d+\.\d # )/g ✓ # matches $# = # $# = # $# = # ✕ line #: "amount": "#" (string) What a multi-step agent run costs.
+Estimate the cost of a multi-step agent run where the context grows every step, across every model on our price list.
+Open Agent Run Cost Planner Agent Run Cost Planner Fixed prompt tokens + steps × (tool result + output) Steps (model calls) per run · Runs per month ✓ Cost of the agent run on each model, side by side Call a remote MCP server from the browser.
+Connect to a remote MCP server over Streamable HTTP or SSE, list tools, and call them.
+No signup and no proxy.
+Open MCP Inspector MCP Inspector → tools/list { "jsonrpc": "#", "id": #, "method": "tools/list", "params": {} } Deterministic tool-definition checks.
+Lint MCP tool definitions with the deterministic TDQS hard gates.
+This is not the #–# model score.
+Open TDQS Hard-Gate Lint TDQS Hard-Gate Lint "name": "get_weather" ✓ Hard gates Schema signals Shadow candidates Need help? Click me × What it is Free browser tools and a hand-curated directory for building AI agents, also available to agents over a REST API and an MCP server.
 Who it's for Developers working with LLM APIs, tool calling and MCP.
 How it compares No signup, and the web tools run in your browser, so what you paste stays on your device.
 A directory worth bookmarking Frameworks, MCP servers, sandboxes, observability and more, hand-picked and verified.

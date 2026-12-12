@@ -1,6 +1,6 @@
 {
   "pages": {
-    "/": "0bd95601890f9f00a95b65d5b9666e925809f03139a0049989045c8f3d6f184f",
+    "/": "b5170a5d001015c84bc9a8f5ede351114e4cf050380cd8c18ef6f7bf2253661c",
     "/pricing": "8b438ff0a37dbefc603ac41cb1665b73ff190d1aeea5e171f2bbf8de1fa55857",
     "/terms": "1e5e47cbf00ad00bea321e41560ffbe4a33e8d68d1b802dfb2f78a9786330503"
   },
@@ -10,5 +10,5 @@
     "https://buy.stripe.com/cNieVdaBg9qJ3Eu1hI7kc0a",
     "https://buy.stripe.com/dRm28raBgbyRgrg0dE7kc01"
   ],
-  "updated": "2026-12-05T15:37:47.058111+00:00"
+  "updated": "2026-12-12T03:11:22.165372+00:00"
 }
