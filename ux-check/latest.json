@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "status": "issues",
-  "pagesCrawled": 112,
+  "pagesCrawled": 113,
   "issues": [
     {
       "severity": "medium",
@@ -14,7 +14,7 @@
     {
       "severity": "medium",
       "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/claude-opus-5-5-vs-gpt-6.2-sol",
+      "url": "https://agenttoolbox.pages.dev/compare/claude-fable-5-2-vs-gemini-4-neon",
       "viewport": "phone",
       "detail": "Tap target 58×24 CSS px (min 24)",
       "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
@@ -44,7 +44,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -56,7 +56,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -68,7 +68,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -78,13 +78,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/todo-and-plan-tools-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/hosted-mcp-in-model-apis-for-agents",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/todo-and-plan-tools-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/hosted-mcp-in-model-apis-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -92,7 +92,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 334,
-  "generatedAt": "2026-12-12T10:54:38.187Z",
-  "durationMs": 377891
+  "linksChecked": 336,
+  "generatedAt": "2026-12-13T02:03:49.701Z",
+  "durationMs": 383784
 }
