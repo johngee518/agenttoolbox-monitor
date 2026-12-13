@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T10:46:58Z",
+  "fetchedAt": "2026-12-13T01:56:42Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -85,8 +85,8 @@
     {
       "id": "loop-blog",
       "label": "The Loop blog posts",
-      "lastChecked": "2026-12-11",
-      "ageDays": 1,
+      "lastChecked": "2026-12-12",
+      "ageDays": 0,
       "windowDays": 3,
       "stale": false,
       "pages": [
