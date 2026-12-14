@@ -1,8 +1,16 @@
 {
   "date": "2026-12-13",
   "status": "issues",
-  "pagesCrawled": 111,
+  "pagesCrawled": 112,
   "issues": [
+    {
+      "severity": "medium",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-claude-opus-5-5",
+      "viewport": "phone",
+      "detail": "Tap target 58×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+    },
     {
       "severity": "medium",
       "type": "internal-404",
@@ -16,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 96,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -62,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/hosted-mcp-in-model-apis-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/passing-reasoning-back-in-agent-loops",
       "form": "phone",
       "perf": 99,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/hosted-mcp-in-model-apis-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/passing-reasoning-back-in-agent-loops",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -76,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 335,
-  "generatedAt": "2026-12-13T10:59:14.869Z",
-  "durationMs": 410357
+  "linksChecked": 337,
+  "generatedAt": "2026-12-14T01:52:07.387Z",
+  "durationMs": 388020
 }
