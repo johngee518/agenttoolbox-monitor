@@ -1,15 +1,119 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "status": "issues",
   "pagesCrawled": 112,
   "issues": [
     {
       "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-claude-opus-5-5",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/tokens",
       "viewport": "phone",
-      "detail": "Tap target 58×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/tokens",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/schema",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/schema",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/lint",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/lint",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/mcp",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/mcp",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
+      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/inspect",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/inspect",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/tdqs",
+      "viewport": "phone",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
+    },
+    {
+      "severity": "medium",
+      "type": "axe-link-in-text-block",
+      "url": "https://agenttoolbox.pages.dev/tools/tdqs",
+      "viewport": "desktop",
+      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
+      "selector": "a[rel=\"nofollow sponsored\"]"
     },
     {
       "severity": "medium",
@@ -24,7 +128,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 98,
+      "perf": 95,
       "a11y": 100
     },
     {
@@ -36,7 +140,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -48,7 +152,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -60,7 +164,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -70,13 +174,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/passing-reasoning-back-in-agent-loops",
+      "url": "https://agenttoolbox.pages.dev/blog/video-input-costs-for-agents",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/passing-reasoning-back-in-agent-loops",
+      "url": "https://agenttoolbox.pages.dev/blog/video-input-costs-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -84,7 +188,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 337,
-  "generatedAt": "2026-12-14T01:52:07.387Z",
-  "durationMs": 388020
+  "linksChecked": 336,
+  "generatedAt": "2026-12-15T07:39:26.597Z",
+  "durationMs": 404316
 }
