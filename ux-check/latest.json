@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "issues",
-  "pagesCrawled": 115,
+  "pagesCrawled": 116,
   "issues": [
     {
       "severity": "medium",
       "type": "axe-link-in-text-block",
       "url": "https://agenttoolbox.pages.dev/tools/tokens",
-      "viewport": "desktop",
+      "viewport": "phone",
       "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
       "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
     },
@@ -15,7 +15,7 @@
       "severity": "medium",
       "type": "axe-link-in-text-block",
       "url": "https://agenttoolbox.pages.dev/tools/tokens",
-      "viewport": "phone",
+      "viewport": "desktop",
       "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
       "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
     },
@@ -114,14 +114,6 @@
       "viewport": "desktop",
       "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
       "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gpt-6.2-sol-vs-claude-sonnet-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 58×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
     },
     {
       "severity": "medium",
@@ -136,7 +128,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -148,7 +140,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -160,7 +152,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -172,7 +164,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -182,13 +174,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/building-a-web-fetch-tool-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-elicitation-for-agent-builders",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/building-a-web-fetch-tool-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-elicitation-for-agent-builders",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -196,7 +188,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 340,
-  "generatedAt": "2026-12-16T04:49:59.372Z",
-  "durationMs": 392586
+  "linksChecked": 342,
+  "generatedAt": "2026-12-16T19:59:52.033Z",
+  "durationMs": 425509
 }
