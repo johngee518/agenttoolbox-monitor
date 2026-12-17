@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "issues",
   "pagesCrawled": 116,
   "issues": [
@@ -118,9 +118,41 @@
     {
       "severity": "medium",
       "type": "internal-404",
+      "url": "https://agenttoolbox.pages.dev/ja",
+      "viewport": "link",
+      "detail": "Internal link check failed: The operation was aborted due to timeout",
+      "selector": "a[href]"
+    },
+    {
+      "severity": "medium",
+      "type": "internal-404",
+      "url": "https://agenttoolbox.pages.dev/api/directory",
+      "viewport": "link",
+      "detail": "Internal link check failed: The operation was aborted due to timeout",
+      "selector": "a[href]"
+    },
+    {
+      "severity": "medium",
+      "type": "internal-404",
+      "url": "https://agenttoolbox.pages.dev/signin?next=%2Fcompare%2Fgemini-4-carbon-vs-gpt-6.2-sol",
+      "viewport": "link",
+      "detail": "Internal link check failed: The operation was aborted due to timeout",
+      "selector": "a[href]"
+    },
+    {
+      "severity": "medium",
+      "type": "internal-404",
       "url": "https://agenttoolbox.pages.dev/api/mcp",
       "viewport": "link",
       "detail": "Internal link returned HTTP 405",
+      "selector": "a[href]"
+    },
+    {
+      "severity": "medium",
+      "type": "internal-404",
+      "url": "https://agenttoolbox.pages.dev/signin?next=%2Fblog%2Fmcp-extensions-for-agent-builders",
+      "viewport": "link",
+      "detail": "Internal link check failed: The operation was aborted due to timeout",
       "selector": "a[href]"
     }
   ],
@@ -128,7 +160,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -140,7 +172,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -152,7 +184,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -164,7 +196,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -176,7 +208,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/mcp-elicitation-for-agent-builders",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -189,6 +221,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 342,
-  "generatedAt": "2026-12-16T19:59:52.033Z",
-  "durationMs": 425509
+  "generatedAt": "2026-12-17T16:33:48.349Z",
+  "durationMs": 403574
 }
