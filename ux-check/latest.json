@@ -5,14 +5,6 @@
   "issues": [
     {
       "severity": "medium",
-      "type": "tap-target",
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-carbon-vs-claude-opus-5-5",
-      "viewport": "phone",
-      "detail": "Tap target 58×24 CSS px (min 24)",
-      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
-    },
-    {
-      "severity": "medium",
       "type": "internal-404",
       "url": "https://agenttoolbox.pages.dev/api/mcp",
       "viewport": "link",
@@ -24,7 +16,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 94,
+      "perf": 93,
       "a11y": 100
     },
     {
@@ -85,6 +77,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 345,
-  "generatedAt": "2026-12-18T10:58:46.620Z",
-  "durationMs": 422135
+  "generatedAt": "2026-12-18T16:17:38.789Z",
+  "durationMs": 428927
 }
