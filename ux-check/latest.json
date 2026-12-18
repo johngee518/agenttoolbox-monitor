@@ -1,143 +1,15 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "issues",
-  "pagesCrawled": 116,
+  "pagesCrawled": 117,
   "issues": [
     {
       "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/tokens",
+      "type": "tap-target",
+      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-carbon-vs-claude-opus-5-5",
       "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/tokens",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/schema",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/schema",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/lint",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/lint",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/mcp",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/mcp",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/run-cost",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (2 nodes): li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]; li:nth-child(2) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]",
-      "selector": "li:nth-child(1) > a[rel=\"nofollow sponsored\"][target=\"_blank\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/inspect",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/inspect",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/tdqs",
-      "viewport": "phone",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "axe-link-in-text-block",
-      "url": "https://agenttoolbox.pages.dev/tools/tdqs",
-      "viewport": "desktop",
-      "detail": "Links must be distinguishable without relying on color (1 node): a[rel=\"nofollow sponsored\"]",
-      "selector": "a[rel=\"nofollow sponsored\"]"
-    },
-    {
-      "severity": "medium",
-      "type": "internal-404",
-      "url": "https://agenttoolbox.pages.dev/ja",
-      "viewport": "link",
-      "detail": "Internal link check failed: The operation was aborted due to timeout",
-      "selector": "a[href]"
-    },
-    {
-      "severity": "medium",
-      "type": "internal-404",
-      "url": "https://agenttoolbox.pages.dev/api/directory",
-      "viewport": "link",
-      "detail": "Internal link check failed: The operation was aborted due to timeout",
-      "selector": "a[href]"
-    },
-    {
-      "severity": "medium",
-      "type": "internal-404",
-      "url": "https://agenttoolbox.pages.dev/signin?next=%2Fcompare%2Fgemini-4-carbon-vs-gpt-6.2-sol",
-      "viewport": "link",
-      "detail": "Internal link check failed: The operation was aborted due to timeout",
-      "selector": "a[href]"
+      "detail": "Tap target 58×24 CSS px (min 24)",
+      "selector": "main#main > div.wrap > div.toolhead:nth-of-type(1) > div.eyebrow.fadeup > a"
     },
     {
       "severity": "medium",
@@ -146,21 +18,13 @@
       "viewport": "link",
       "detail": "Internal link returned HTTP 405",
       "selector": "a[href]"
-    },
-    {
-      "severity": "medium",
-      "type": "internal-404",
-      "url": "https://agenttoolbox.pages.dev/signin?next=%2Fblog%2Fmcp-extensions-for-agent-builders",
-      "viewport": "link",
-      "detail": "Internal link check failed: The operation was aborted due to timeout",
-      "selector": "a[href]"
     }
   ],
   "lighthouse": [
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 94,
       "a11y": 100
     },
     {
@@ -172,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -184,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -196,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -206,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-elicitation-for-agent-builders",
+      "url": "https://agenttoolbox.pages.dev/blog/effective-context-length-for-agents",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-elicitation-for-agent-builders",
+      "url": "https://agenttoolbox.pages.dev/blog/effective-context-length-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -220,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 342,
-  "generatedAt": "2026-12-17T16:33:48.349Z",
-  "durationMs": 403574
+  "linksChecked": 345,
+  "generatedAt": "2026-12-18T10:58:46.620Z",
+  "durationMs": 422135
 }
