@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "status": "issues",
   "pagesCrawled": 119,
   "issues": [
@@ -16,7 +16,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -40,7 +40,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/mcp-deprecated-roots-sampling-logging",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -77,6 +77,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 350,
-  "generatedAt": "2026-12-21T19:52:24.418Z",
-  "durationMs": 379265
+  "generatedAt": "2026-12-22T17:44:24.542Z",
+  "durationMs": 388434
 }
