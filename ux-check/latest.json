@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "status": "issues",
   "pagesCrawled": 119,
   "issues": [
@@ -16,7 +16,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -28,7 +28,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -52,7 +52,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -77,6 +77,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 350,
-  "generatedAt": "2026-12-22T17:44:24.542Z",
-  "durationMs": 388434
+  "generatedAt": "2026-12-23T17:17:15.357Z",
+  "durationMs": 377515
 }
