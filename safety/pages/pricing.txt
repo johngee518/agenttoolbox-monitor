@@ -12,6 +12,21 @@ $0 60 API / MCP requests per hour All tools + directory search No API key requir
 $19 /month Unlimited fair-use API access via x-api-key API key delivered instantly Priority access to new tools Email support · Cancel anytime Upgrade to Pro Have a promo code? Enter it at checkout.
 Cancel anytime.
 See our refund policy .
+What the API and MCP server cover The API and the MCP server expose the same four tools.
+They list the tools on the site, search the hand-curated directory by words and category, estimate the tokens in a piece of text and the list-price cost across the models in our price table , convert one JSON Schema into OpenAI, Anthropic and MCP tool definitions, and build a generic mcpServers config for a local command or a remote URL.
+The endpoints are described in the OpenAPI file and the developer docs .
+They are deliberately small.
+The token estimate is a rough heuristic of about four characters, or 1.3 words, per token, not a provider tokenizer, and the directory search is a plain case-insensitive match over names, descriptions and tags.
+Nothing here calls a model, crawls the web or claims that a listed server is healthy.
+If you need exact token counts for billing, use the provider's own counter.
+Which plan fits Start on Free.
+It needs no account and no key: 60 API and MCP requests per hour per IP address is plenty for trying the tools from a script, wiring the MCP server into an editor, or checking costs before you commit to a model.
+Every web tool on the site is free whatever you choose, and none of them count against a limit.
+Pro makes sense when an agent in production calls the API or MCP server often enough to hit the hourly cap, for example when many runs share one IP address.
+You send the key in the x-api-key header and the fair-use access replaces the free hourly limit.
+Pro is $19 a month, or $190 a year, which is two months free.
+You can cancel at any time and the plan stays active until the end of the period you paid for.
+Our refund policy explains what happens if a charge looks wrong.
 Frequently asked questions How much does Agent Toolbox Pro cost? Pro costs $19 per month or $190 per year (two months free).
 Payment is handled by Stripe, and promo codes can be entered at checkout.
 What do I get on the free plan? The free plan includes 60 API and MCP requests per hour per IP, all tools and directory search, with no API key required.
