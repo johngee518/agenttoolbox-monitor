@@ -1,17 +1,8 @@
 {
-  "date": "2026-12-23",
-  "status": "issues",
-  "pagesCrawled": 119,
-  "issues": [
-    {
-      "severity": "medium",
-      "type": "internal-404",
-      "url": "https://agenttoolbox.pages.dev/api/mcp",
-      "viewport": "link",
-      "detail": "Internal link returned HTTP 405",
-      "selector": "a[href]"
-    }
-  ],
+  "date": "2026-12-24",
+  "status": "ok",
+  "pagesCrawled": 112,
+  "issues": [],
   "lighthouse": [
     {
       "url": "https://agenttoolbox.pages.dev/",
@@ -38,13 +29,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
+      "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/compare/gemini-4-neon-vs-gpt-6.2-astra",
+      "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -52,7 +43,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -62,13 +53,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-deprecated-roots-sampling-logging",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-tool-annotations-for-agents",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-deprecated-roots-sampling-logging",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-tool-annotations-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -76,7 +67,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 350,
-  "generatedAt": "2026-12-23T17:17:15.357Z",
-  "durationMs": 377515
+  "linksChecked": 335,
+  "generatedAt": "2026-12-24T17:17:01.616Z",
+  "durationMs": 365628
 }
