@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T17:09:59Z",
+  "generatedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T17:11:01Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -10,7 +10,7 @@
       "id": "models",
       "label": "AI model list prices and public scores",
       "lastChecked": "2026-12-23",
-      "ageDays": 1,
+      "ageDays": 2,
       "windowDays": 3,
       "stale": false,
       "pages": [
@@ -28,7 +28,7 @@
     {
       "id": "openrouter-week",
       "label": "OpenRouter used-this-week ranks",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "ageDays": 0,
       "windowDays": 3,
       "stale": false,
@@ -43,7 +43,7 @@
       "id": "directory-evidence",
       "label": "Directory Tools, Health, and Last seen",
       "lastChecked": "2026-12-18",
-      "ageDays": 6,
+      "ageDays": 7,
       "windowDays": 7,
       "stale": false,
       "pages": [
@@ -58,7 +58,7 @@
       "id": "directory-listings",
       "label": "Directory catalog (names, URLs, descriptions)",
       "lastChecked": "2026-12-18",
-      "ageDays": 6,
+      "ageDays": 7,
       "windowDays": 30,
       "stale": false,
       "pages": [
@@ -73,7 +73,7 @@
       "id": "mcp-registry",
       "label": "Official MCP Registry snapshot",
       "lastChecked": "2026-12-16",
-      "ageDays": 8,
+      "ageDays": 9,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -85,7 +85,7 @@
     {
       "id": "loop-blog",
       "label": "The Loop blog posts",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "ageDays": 0,
       "windowDays": 3,
       "stale": false,
@@ -101,7 +101,7 @@
       "id": "games",
       "label": "Community games gallery",
       "lastChecked": "2026-12-16",
-      "ageDays": 8,
+      "ageDays": 9,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -114,7 +114,7 @@
       "id": "stripe-products",
       "label": "Stripe product and price ids",
       "lastChecked": "2026-12-14",
-      "ageDays": 10,
+      "ageDays": 11,
       "windowDays": 90,
       "stale": false,
       "pages": [
@@ -126,7 +126,7 @@
       "id": "tools-catalog",
       "label": "On-site tool list",
       "lastChecked": "2026-12-01",
-      "ageDays": 23,
+      "ageDays": 24,
       "windowDays": 90,
       "stale": false,
       "pages": [
