@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "ok",
-  "pagesCrawled": 112,
+  "pagesCrawled": 113,
   "issues": [],
   "lighthouse": [
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -31,7 +31,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -43,7 +43,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -53,13 +53,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-tool-annotations-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/reranking-models-for-agent-retrieval",
       "form": "phone",
-      "perf": 100,
+      "perf": 99,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-tool-annotations-for-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/reranking-models-for-agent-retrieval",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -67,7 +67,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 335,
-  "generatedAt": "2026-12-24T17:17:01.616Z",
-  "durationMs": 365628
+  "linksChecked": 339,
+  "generatedAt": "2026-12-25T17:18:31.829Z",
+  "durationMs": 404091
 }
