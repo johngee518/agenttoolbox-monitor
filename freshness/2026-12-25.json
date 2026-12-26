@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T17:11:01Z",
+  "fetchedAt": "2026-12-26T16:13:37Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -113,8 +113,8 @@
     {
       "id": "stripe-products",
       "label": "Stripe product and price ids",
-      "lastChecked": "2026-12-14",
-      "ageDays": 11,
+      "lastChecked": "2026-12-17",
+      "ageDays": 8,
       "windowDays": 90,
       "stale": false,
       "pages": [
