@@ -1,13 +1,30 @@
 {
-  "date": "2026-12-25",
-  "status": "ok",
+  "date": "2026-12-26",
+  "status": "issues",
   "pagesCrawled": 113,
-  "issues": [],
+  "issues": [
+    {
+      "severity": "medium",
+      "type": "clipped-text",
+      "url": "https://agenttoolbox.pages.dev/",
+      "viewport": "phone",
+      "detail": "overflow hidden clips text (x: scroll 394x9829 vs client 390x9829)",
+      "selector": "main#main > section.v2:nth-of-type(1)"
+    },
+    {
+      "severity": "medium",
+      "type": "clipped-text",
+      "url": "https://agenttoolbox.pages.dev/",
+      "viewport": "desktop",
+      "detail": "overflow hidden clips text (x: scroll 1421x9864 vs client 1366x9864)",
+      "selector": "main#main > section.v2:nth-of-type(1)"
+    }
+  ],
   "lighthouse": [
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -19,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -31,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -43,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -55,7 +72,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog/reranking-models-for-agent-retrieval",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -68,6 +85,6 @@
   "redirectedToCanonical": false,
   "truncated": false,
   "linksChecked": 339,
-  "generatedAt": "2026-12-25T17:18:31.829Z",
-  "durationMs": 404091
+  "generatedAt": "2026-12-26T16:21:58.490Z",
+  "durationMs": 411268
 }
