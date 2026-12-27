@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "status": "issues",
-  "pagesCrawled": 113,
+  "pagesCrawled": 115,
   "issues": [
     {
       "severity": "medium",
@@ -24,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -36,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -70,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/reranking-models-for-agent-retrieval",
+      "url": "https://agenttoolbox.pages.dev/blog/computer-use-agents-screenshot-click-loop",
       "form": "phone",
       "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/reranking-models-for-agent-retrieval",
+      "url": "https://agenttoolbox.pages.dev/blog/computer-use-agents-screenshot-click-loop",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -84,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 339,
-  "generatedAt": "2026-12-26T16:21:58.490Z",
-  "durationMs": 411268
+  "linksChecked": 343,
+  "generatedAt": "2026-12-27T17:01:13.568Z",
+  "durationMs": 426876
 }
