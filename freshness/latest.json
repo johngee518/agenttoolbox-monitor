@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25",
-  "fetchedAt": "2026-12-26T16:13:37Z",
+  "generatedAt": "2026-12-27",
+  "fetchedAt": "2026-12-27T16:53:22Z",
   "source": "https://agenttoolbox.net/freshness.json",
   "timezone": "America/Chicago",
   "status": "ok",
@@ -9,8 +9,8 @@
     {
       "id": "models",
       "label": "AI model list prices and public scores",
-      "lastChecked": "2026-12-23",
-      "ageDays": 2,
+      "lastChecked": "2026-12-27",
+      "ageDays": 0,
       "windowDays": 3,
       "stale": false,
       "pages": [
@@ -29,7 +29,7 @@
       "id": "openrouter-week",
       "label": "OpenRouter used-this-week ranks",
       "lastChecked": "2026-12-25",
-      "ageDays": 0,
+      "ageDays": 2,
       "windowDays": 3,
       "stale": false,
       "pages": [
@@ -42,8 +42,8 @@
     {
       "id": "directory-evidence",
       "label": "Directory Tools, Health, and Last seen",
-      "lastChecked": "2026-12-18",
-      "ageDays": 7,
+      "lastChecked": "2026-12-26",
+      "ageDays": 1,
       "windowDays": 7,
       "stale": false,
       "pages": [
@@ -57,8 +57,8 @@
     {
       "id": "directory-listings",
       "label": "Directory catalog (names, URLs, descriptions)",
-      "lastChecked": "2026-12-18",
-      "ageDays": 7,
+      "lastChecked": "2026-12-26",
+      "ageDays": 1,
       "windowDays": 30,
       "stale": false,
       "pages": [
@@ -73,7 +73,7 @@
       "id": "mcp-registry",
       "label": "Official MCP Registry snapshot",
       "lastChecked": "2026-12-16",
-      "ageDays": 9,
+      "ageDays": 11,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -85,7 +85,7 @@
     {
       "id": "loop-blog",
       "label": "The Loop blog posts",
-      "lastChecked": "2026-12-25",
+      "lastChecked": "2026-12-27",
       "ageDays": 0,
       "windowDays": 3,
       "stale": false,
@@ -101,7 +101,7 @@
       "id": "games",
       "label": "Community games gallery",
       "lastChecked": "2026-12-16",
-      "ageDays": 9,
+      "ageDays": 11,
       "windowDays": 14,
       "stale": false,
       "pages": [
@@ -113,8 +113,8 @@
     {
       "id": "stripe-products",
       "label": "Stripe product and price ids",
-      "lastChecked": "2026-12-17",
-      "ageDays": 8,
+      "lastChecked": "2026-12-14",
+      "ageDays": 13,
       "windowDays": 90,
       "stale": false,
       "pages": [
@@ -126,7 +126,7 @@
       "id": "tools-catalog",
       "label": "On-site tool list",
       "lastChecked": "2026-12-01",
-      "ageDays": 24,
+      "ageDays": 26,
       "windowDays": 90,
       "stale": false,
       "pages": [
