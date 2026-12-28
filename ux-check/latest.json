@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "status": "issues",
-  "pagesCrawled": 115,
+  "pagesCrawled": 116,
   "issues": [
     {
       "severity": "medium",
@@ -24,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -36,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -48,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -60,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -70,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/computer-use-agents-screenshot-click-loop",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-events-for-agent-builders",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/computer-use-agents-screenshot-click-loop",
+      "url": "https://agenttoolbox.pages.dev/blog/mcp-events-for-agent-builders",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -84,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 343,
-  "generatedAt": "2026-12-27T17:01:13.568Z",
-  "durationMs": 426876
+  "linksChecked": 345,
+  "generatedAt": "2026-12-28T20:51:06.087Z",
+  "durationMs": 393184
 }
