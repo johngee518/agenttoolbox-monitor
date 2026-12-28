@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T23:32:55.585330+00:00",
+  "updated": "2026-12-28T12:22:13.886484+00:00",
   "urls": {
     "https://api.market/mcp": {
-      "hash": "025ec857c2f61dbcffdb3f9d12d8c56bff92fd32a03708492073b58239283ac8",
-      "title": "MCP Gateway: 17,200+ API Tools for AI Agents | API.market",
+      "hash": "1627d2dbc6c6279b90a50c5b97c8c101332233dada5ce2604793caf96cc986b2",
+      "title": "MCP Gateway: 20,300+ API Tools for AI Agents | API.market",
       "kind": "tool",
       "label": "community tool: API.market MCP Gateway",
-      "updated": "2026-12-23T23:32:55.585330+00:00"
+      "updated": "2026-12-28T12:22:13.886484+00:00"
     }
   }
 }
