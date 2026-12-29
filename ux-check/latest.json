@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "issues",
-  "pagesCrawled": 116,
+  "pagesCrawled": 117,
   "issues": [
     {
       "severity": "medium",
@@ -24,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 99,
+      "perf": 96,
       "a11y": 100
     },
     {
@@ -36,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -48,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
@@ -60,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 100,
+      "perf": 97,
       "a11y": 100
     },
     {
@@ -70,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-events-for-agent-builders",
+      "url": "https://agenttoolbox.pages.dev/blog/speculative-decoding-for-local-agents",
       "form": "phone",
-      "perf": 100,
+      "perf": 98,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/mcp-events-for-agent-builders",
+      "url": "https://agenttoolbox.pages.dev/blog/speculative-decoding-for-local-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -84,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 345,
-  "generatedAt": "2026-12-28T20:51:06.087Z",
-  "durationMs": 393184
+  "linksChecked": 347,
+  "generatedAt": "2026-12-29T18:00:18.349Z",
+  "durationMs": 452484
 }
