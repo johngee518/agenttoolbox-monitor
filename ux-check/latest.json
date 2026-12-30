@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "issues",
-  "pagesCrawled": 117,
+  "pagesCrawled": 118,
   "issues": [
     {
       "severity": "medium",
@@ -24,7 +24,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/",
       "form": "phone",
-      "perf": 96,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -36,7 +36,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/models",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -48,7 +48,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/compare/grok-4.7-vs-claude-haiku-5-5",
       "form": "phone",
-      "perf": 98,
+      "perf": 100,
       "a11y": 100
     },
     {
@@ -60,7 +60,7 @@
     {
       "url": "https://agenttoolbox.pages.dev/blog",
       "form": "phone",
-      "perf": 97,
+      "perf": 99,
       "a11y": 100
     },
     {
@@ -70,13 +70,13 @@
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/speculative-decoding-for-local-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/semantic-caching-for-agents",
       "form": "phone",
-      "perf": 98,
+      "perf": 99,
       "a11y": 100
     },
     {
-      "url": "https://agenttoolbox.pages.dev/blog/speculative-decoding-for-local-agents",
+      "url": "https://agenttoolbox.pages.dev/blog/semantic-caching-for-agents",
       "form": "desktop",
       "perf": 100,
       "a11y": 100
@@ -84,7 +84,7 @@
   ],
   "redirectedToCanonical": false,
   "truncated": false,
-  "linksChecked": 347,
-  "generatedAt": "2026-12-29T18:00:18.349Z",
-  "durationMs": 452484
+  "linksChecked": 349,
+  "generatedAt": "2026-12-30T17:42:42.121Z",
+  "durationMs": 396763
 }
